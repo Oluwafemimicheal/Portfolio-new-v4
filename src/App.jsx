@@ -1,15 +1,42 @@
 import { Route, Routes } from "react-router-dom"
-import LandingPage from "./layout/landingPage"
-import Homepage from "./pages/Homepage"
+import { AdminDashboard, LayoutLandingPage, LayoutAdmin, Homepage, LayoutCurriculum, CurriculumPage, TaskPage, LayoutTask } from "./index"
+import { SidebarProvider } from "./components/ui/sidebar"
 
 const App = () => {
   return (
+
     <div className="lg:overflow-x-hidden">
-     <Routes>
-        <Route element={<LandingPage />}>
+
+      {/* Landing-page */}
+      <Routes>
+        <Route element={<LayoutLandingPage />}>
           <Route index path="/" element={<Homepage />} />
-      </Route>
-     </Routes>
+        </Route>
+      </Routes>
+
+      {/* Curriculum */}
+      <Routes>
+        <Route element={<LayoutCurriculum />}>
+          <Route index path="/curriculum" element={<CurriculumPage />} />
+        </Route>
+      </Routes>
+
+      {/* Task */}
+      <Routes>
+        <Route element={<LayoutTask />}>
+          <Route index path="/task" element={<TaskPage />} />
+        </Route>
+      </Routes>
+
+
+      {/* AdminDashboard */}
+      <SidebarProvider>
+        <Routes>
+          <Route element={<LayoutAdmin />}>
+            <Route path="/dashboard" element={<AdminDashboard />} />
+          </Route>
+        </Routes>
+      </SidebarProvider>
     </div>
   )
 }

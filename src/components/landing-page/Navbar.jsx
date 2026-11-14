@@ -44,14 +44,14 @@ const Navbar = () => {
   }, [])
 
   return (
-    <header className={`${scroll ? "sticky" : "fixed backdrop-blur-sm"} top-0 left-0 w-full z-99`}>
+    <header className={`${scroll ? "fixed" : "fixed backdrop-blur-sm"} top-0 left-0 w-full z-99`}>
       <nav className={`${flexStyle} px-5 lg:px-0 lg:w-300 mx-auto py-2`}>
         <div className='w-14 lg:w-20'>
           <img src={Logo} alt="logo"/>
         </div>
         
-        <div className={`${flexStyle} gap-5`}>
-          <ul className='hidden lg:flex items-center gap-10'>
+        <div className={`${flexStyle} gap-2`}>
+          <ul className='hidden lg:flex items-center gap-10 lg:mr-10'>
             {
               links.map((link) => (
                 <li key={link.id}><a href={`#${link.id}`}>{link.title}</a></li>
