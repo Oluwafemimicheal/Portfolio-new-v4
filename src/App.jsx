@@ -1,5 +1,5 @@
 import { Route, Routes } from "react-router-dom"
-import { AdminDashboard, LayoutLandingPage, LayoutAdmin, Homepage, LayoutCurriculum, CurriculumPage, TaskPage, LayoutTask } from "./index"
+import { AdminDashboard, LayoutLandingPage, LayoutAdmin, Homepage, LayoutCurriculum, CurriculumPage, TaskPage, LayoutTask, Categories, Courses, Users, Reports, Certifications, EmailCenter } from "./index"
 import { SidebarProvider } from "./components/ui/sidebar"
 
 const App = () => {
@@ -34,6 +34,12 @@ const App = () => {
         <Routes>
           <Route element={<LayoutAdmin />}>
             <Route path="/dashboard" element={<AdminDashboard />} />
+            <Route path="/categories" element={<Categories />} />
+            <Route path="/courses" element={<Courses />} />
+            <Route path="/users" element={<Users />} />
+            <Route path="/reports" element={<Reports />} />
+            <Route path="/certifications" element={<Certifications />} />
+            <Route path="/email-center" element={<EmailCenter />} />
           </Route>
         </Routes>
       </SidebarProvider>

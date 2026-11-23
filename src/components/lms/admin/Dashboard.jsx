@@ -33,9 +33,9 @@ const Dashboard = () => {
     <div className="w-full space-y-5">
       <Heading title="Dashboard" />
 
-      <div className="grid grid-cols-4 gap-5">
+      <div className="grid lg:grid-cols-4 gap-5">
         {statData.map((data, index) => (
-          <Card key={index}>
+          <Card key={index} className={"bg-transparent!"}>
             <CardHeader>
               {data.icon}
             </CardHeader>

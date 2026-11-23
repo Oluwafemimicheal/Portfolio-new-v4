@@ -1,11 +1,10 @@
-import ContentDisplay from "@/components/curriculum/ContentDisplay"
-import { CurriculumHeading } from ".."
+import { CurriculumContentDisplay, CurriculumHeading } from ".."
 
 const Curriculum = () => {
   return (
     <>
       <CurriculumHeading/>
-      <ContentDisplay/>
+      <CurriculumContentDisplay />
     </>
   )
 }

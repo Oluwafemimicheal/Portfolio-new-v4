@@ -25,6 +25,12 @@ export {default as FooterSection} from "./components/landing-page/Footer"
 export {default as AdminDashboard} from "./components/lms/admin/Dashboard"
 export {default as Activity} from "./components/lms/common/activity"
 export {default as Heading} from "./components/lms/common/heading"
+export { default as Courses } from "./components/lms/admin/Courses"
+export { default as Categories } from "./components/lms/admin/Categories"
+export { default as Certifications } from "./components/lms/admin/Certifications"
+export { default as Users } from "./components/lms/admin/Users"
+export { default as Reports } from "./components/lms/admin/Reports"
+export { default as EmailCenter } from "./components/lms/admin/EmailCenter"
 
 //Task components
 export {default as TaskMain} from "./components/task/Task"
@@ -32,3 +38,4 @@ export {default as TaskMain} from "./components/task/Task"
 
 //Curriculum
 export {default as CurriculumHeading} from "./components/curriculum/Heading"
+export { default as CurriculumContentDisplay } from "./components/curriculum/ContentDisplay"

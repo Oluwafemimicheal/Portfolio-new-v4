@@ -34,13 +34,13 @@ const chartConfigPie = {
 
 const Activity = () => {
   return (
-    <section className="grid grid-cols-7 gap-5 items-start">
-    <div className="col-span-4 border rounded-sm p-3 space-y-5 overflow-hidden">
+    <section className="grid lg:grid-cols-7 gap-5 items-start">
+      <div className="lg:col-span-4 border rounded-sm p-3 space-y-5 overflow-hidden">
       <div className="flex justify-between">
           <p className="text-muted-foreground text-xs">Activity</p>
         <Button variant="outline" size="xs" className={"cursor-pointer"}>Student details</Button>
       </div>
-      <ChartContainer config={chartConfig} className="h-60 w-full">
+        <ChartContainer config={chartConfig} className="h-80 w-full">
         <BarChart accessibilityLayer data={chartData}>
           <CartesianGrid vertical={false} />
           <XAxis
@@ -59,7 +59,7 @@ const Activity = () => {
     </div>
 
 
-    <div className="col-span-3 border rounded-sm p-3 cursor-pointer">
+      <div className="lg:col-span-3 border rounded-sm p-3 cursor-pointer">
         <div className="flex justify-between">
           <p className="text-muted-foreground text-xs">Activity</p>
           <Button variant="outline" size="xs" className={"cursor-pointer"}>Instructor</Button>

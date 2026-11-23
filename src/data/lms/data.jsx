@@ -4,10 +4,6 @@ export const sidebarLinks = [
     url: "/dashboard"
   },
   {
-    title: "Categories",
-    url: "/categories"
-  },
-  {
     title: "Courses",
     url: "/courses"
   },

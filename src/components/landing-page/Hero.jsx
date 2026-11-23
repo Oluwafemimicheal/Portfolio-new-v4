@@ -8,18 +8,22 @@ const Hero = () => {
   return (
 
     <section>
-      <div className="px-5 lg:px-0 lg:w-200 mx-auto flex flex-col justify-center items-center lg:h-180 h-screen text-center space-y-8 pt-20">
-        <Badge variant={"secondary"}><div className="w-2 h-2 rounded-full bg-my-color"></div> Vision</Badge>
+
+      <div className="px-5 lg:px-0 lg:w-200 mx-auto flex flex-col justify-center items-center lg:h-180 h-screen text-center space-y-8 pt-20 relative overflow-hidden">
+        <div className="w-130 h-80 blur-3xl -right-100 -top-40 absolute rounded-full bg-blue-800/10"></div>
+        <div className="w-130 h-80 blur-3xl -left-100 -bottom-30 absolute rounded-full bg-blue-800/5"></div>
+
+        <Badge variant={"secondary"} className={"border border-muted-foreground bg-transparent"}><div className="w-2 h-2 rounded-full bg-orange-500"><div className="w-2 h-2 rounded-full bg-orange-500 animate-ping"></div></div> Vision</Badge>
         <div className="space-y-2" >
           <h1 className="font-semibold text-2xl lg:text-3xl">I Don't Just Build Frontend / Backends - I Solve the Problems Behind Every User Journey.</h1>
-          <p className="text-muted-foreground text-lg">Your users shouldn't have to struggle to use your product. I build the systems behind the scenes that remove common problems.
+          <p className="text-muted-foreground lg:text-lg">Your users shouldn't have to struggle to use your product. I build the systems behind the scenes that remove common problems.
             Improve speed, and make every interaction feel effortless.
           </p>
         </div>
 
 
-        <div className="border border-muted-foreground rounded-md">
-          <Tabs defaultValue="overview" className="px-5 lg:px-0 lg:w-125">
+        <div className="border border-muted-foreground rounded-md w-full">
+          <Tabs defaultValue="overview" className="lg:px-0">
             <TabsList className={"m-1 bg-transparent!"}>
               <TabsTrigger value="agency">AGENCY MAIL</TabsTrigger>
               <TabsTrigger value="personal">PERSONAL MAIL</TabsTrigger>
