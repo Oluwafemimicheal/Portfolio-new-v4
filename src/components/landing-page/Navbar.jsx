@@ -55,11 +55,11 @@ const Navbar = () => {
           <Badge className={"lg:flex hidden bg-green-500/5 border border-green-500/30 py-2.5 text-green-500 backdrop-blur-sm "}><div className="w-2 h-2 rounded-full bg-green-500"><div className="w-2 h-2 rounded-full bg-green-500 animate-ping"></div></div>Available for jobs</Badge>
         </div>
 
-        <div className={`${flexStyle} gap-2`}>
-          <ul className='hidden lg:flex items-center gap-10 lg:mr-10 bg-orange-500/10 shadow backdrop-blur-xs px-3 py-2 rounded-2xl'>
+        <div className={`${flexStyle}`}>
+          <ul className='hidden lg:flex items-center gap-10 lg:mr-10 bg-gray-500/10 shadow backdrop-blur-xs px-3 py-2 rounded-2xl'>
             {
               links.map((link) => (
-                <li key={link.id} className='text-sm'><a href={`#${link.id}`}>{link.title}</a></li>
+                <li key={link.id} className='text-xs'><a href={`#${link.id}`}>{link.title}</a></li>
               ))
             }
           </ul>
@@ -67,7 +67,8 @@ const Navbar = () => {
 
 
           <div className='lg:hidden block space-x-2'>
-            <DropdownMenu className="">
+
+            <DropdownMenu>
               <DropdownMenuTrigger render={<Button variant="outline" />}>
                 <Menu />
               </DropdownMenuTrigger>
