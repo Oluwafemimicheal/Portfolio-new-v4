@@ -52,7 +52,7 @@ const Navbar = () => {
             <div className='w-10 h-10 bg-orange-500 rounded-sm flex justify-center items-center font-bold text-white'>OM</div>
             <h1>Michael.<span className='text-orange-500 font-bold'>Dev</span></h1>
           </div>
-          <Badge className={"lg:block hidden bg-green-500/5 border border-green-500/30 py-2.5 text-green-500 backdrop-blur-sm "}><div className="w-2 h-2 rounded-full bg-green-500"><div className="w-2 h-2 rounded-full bg-green-500 animate-ping"></div></div>Available for jobs</Badge>
+          <Badge className={"lg:inline hidden bg-green-500/5 border border-green-500/30 py-2.5 text-green-500 backdrop-blur-sm "}><div className="w-2 h-2 rounded-full bg-green-500"><div className="w-2 h-2 rounded-full bg-green-500 animate-ping"></div></div>Available for jobs</Badge>
         </div>
 
         <div className={`${flexStyle} gap-2`}>
