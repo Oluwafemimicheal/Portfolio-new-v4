@@ -55,6 +55,7 @@ html{
 
 :root {
     --background: oklch(1 0 0);
+    --background-hero: oklch(100% 0.00011 271.152 / 0.76);
     --foreground: #0b0c10;
     --card: oklch(1 0 0);
     --card-foreground: oklch(0.145 0 0);
@@ -90,6 +91,7 @@ html{
 
 .dark {
     --background: #0b0c10;
+    --background-hero: #0b0c10d8;
     --foreground: oklch(0.985 0 0);
     --card: oklch(0.205 0 0);
     --card-foreground: oklch(0.985 0 0);
@@ -145,4 +147,17 @@ html{
 
 .bg-sidebar {
   background-color: transparent !important;
+}
+
+.hero{
+  height: 100%;
+  background: url("./assets/Scene.gif");
+  background-size: cover;
+  background-position: top;
+  
+}
+
+.overlay{
+  width: 100%;
+  background-color: var(--background-hero);
 }

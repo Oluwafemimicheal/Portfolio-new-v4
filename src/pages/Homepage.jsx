@@ -1,3 +1,4 @@
+import About from "@/components/landing-page/About"
 import Contact from "@/components/landing-page/Contact"
 import Faq from "@/components/landing-page/Faq"
 import Hero from "@/components/landing-page/Hero"
@@ -8,6 +9,7 @@ const Homepage = () => {
   return (
     <div>
       <Hero/>
+      <About />
       <Product/>
       <WorkFlow/>
       <Faq />
