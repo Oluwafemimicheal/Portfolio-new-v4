@@ -71,7 +71,7 @@ const Hero = () => {
           </div>
 
           <div className="flex items-center gap-5">
-            <h3 className="uppercase font-semibold text-sm text-muted-foreground">Verified Profile:</h3>
+            <h3 className="uppercase font-semibold lg:text-sm text-xs text-muted-foreground">Verified Profile:</h3>
             <Link to={"github"} className="flex items-center gap-1 text-muted-foreground hover:text-orange-400"><FaGithub size={18} />Github</Link>
             <Link to={"github"} className="flex items-center gap-1 text-muted-foreground hover:text-orange-400"><FaLinkedin size={18} />LinkedIn</Link>
           </div>
