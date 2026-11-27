@@ -1,7 +1,35 @@
 import React from 'react'
-import { Input } from '../ui/input'
-import { Textarea } from '../ui/textarea'
-import { Button } from '../ui/button'
+import { FaGithub, FaMessage } from 'react-icons/fa6'
+import { Copy, MessageCircle } from 'lucide-react'
+import Card from '../common/Card'
+import { FaLinkedinIn } from 'react-icons/fa'
+import Heading from '../common/heading'
+
+
+
+const socialPlatform = [
+  {
+    icon: <FaLinkedinIn size={20} />,
+    socialName: "LinkedIn",
+    link: "www.linkedin.com",
+    linkName: "oluwafemi_mich32432",
+    desc: "Connect for opportunities"
+  },
+  {
+    icon: <FaGithub size={20} />,
+    socialName: "Github",
+    link: "www.linkedin.com",
+    linkName: "Famich8765",
+    desc: "Code repositories & contributions"
+  },
+  {
+    icon: <FaLinkedinIn size={20} />,
+    socialName: "Twitter",
+    link: "www.linkedin.com",
+    linkName: "@femich_Tech",
+    desc: "Tech insights & developer updates"
+  },
+]
 
 const Contact = () => {
 
@@ -15,27 +43,38 @@ const Contact = () => {
   }
   return (
     <section className='lg:py-20 py-14' id='contact'>
-      <div className='px-5 lg:px-0 lg:w-300 mx-auto justify-center items-center h-auto space-y-5'>
-        <div className='text-center'>
-          <div className="inline-flex items-center gap-2"><div className="w-2 h-2 rounded-full bg-accent-foreground"></div>Communication leads to connection</div>
-          <h2 className='lg:text-2xl uppercase font-semibold'>I will like to hear from you</h2>
-        </div>
-        <div className='lg:w-120 mx-auto mt-14'>
-          <form onSubmit={handleSubmit} className='space-y-5'>
-            <div>
-              <Input type={'text'} placeholder="Oluwafemi Michael" className={"h-12"} />
-            </div>
-            <div>
-              <Input type={'email'} placeholder="username@gmail.com" className={"h-12"} />
-            </div>
-            <div>
-              <Textarea placeholder="Like to say something..." className={"h-35 resize-none"} />
-            </div>
+      <div className='lg:w-220 lg:px-0 mx-auto px-5 space-y-5'>
 
-            <Button variant='secondary' className={"w-full h-12 cursor-pointer"} >Send Message</Button>
-          </form>
+        <div className='mb-10'>
+          <Heading topText={"let's connect"} sectionText={"Get In Touch"} desc={"I am actively open to mid-level Full-Stack Software Engineer roles, high-impact contract opportunities, and international engineering teams."} />
+        </div>
+
+        <div className='bg-gray-500/5 border border-gray-500/10 rounded-2xl py-10 px-30 shadow flex flex-col gap-10 justify-center items-center'>
+          <div className='w-12 h-12 bg-orange-500/30 rounded-lg flex justify-center items-center'>
+            <MessageCircle size={30} />
+          </div>
+
+          <div className='text-center'>
+            <h2 className='text-2xl font-bold'>Start a Conversation</h2>
+            <p className='text-muted-foreground text-sm px-10'>Drop an email to discuss engineering roles, project architectures, or collaboration opportunities.</p>
+          </div>
+
+          <div className='bg-gray-500/5 border border-gray-500/10 rounded-lg p-3 shadow flex justify-center items-center gap-2 text-xs'>
+            <p className='pr-10'>oluwafemicu@gmail.com</p>
+            <button className='flex items-center p-1 gap-1 bg-orange-500 cursor-pointer hover:bg-orange-500 text-white rounded-sm text-xs'><Copy size={10} />Copy</button>
+            <button className='flex items-center p-1 gap-1 bg-orange-500 cursor-pointer hover:bg-orange-500 text-white rounded-sm text-xs'><Copy size={10} />Send Email</button>
+          </div>
+        </div>
+
+        <div className='flex lg:flex-row flex-col items-center gap-5'>
+          {
+            socialPlatform.map((data, index) => (
+              <Card key={index} link={data} />
+            ))
+          }          
         </div>
       </div>
+
     </section>
   )
 }
