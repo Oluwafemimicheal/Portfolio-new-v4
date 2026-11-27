@@ -111,7 +111,7 @@ const BackgroundEx = () => {
           }
         </div>
 
-        <div className="space-y-5 w-200">
+        <div className="space-y-5 lg:w-200 w-full">
 
           <div className="mb-10">
             <div className="flex justify-start items-center gap-5">
