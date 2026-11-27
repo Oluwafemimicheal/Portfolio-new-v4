@@ -46,16 +46,16 @@ const Navbar = () => {
 
   return (
     <header className={`${scroll ? "fixed" : "fixed backdrop-blur-sm"} top-0 left-0 w-full z-99`}>
-      <nav className={`${flexStyle} px-5 lg:px-0 lg:w-300 mx-auto lg:py-3 py-1`}>
+      <nav className={`${flexStyle} px-5 lg:px-0 lg:w-300 mx-auto py-3`}>
         <div className='w-14 lg:w-20 flex items-center gap-10'>
           <div className='flex items-center gap-2'>
-            <div className='w-10 h-8 bg-orange-500 rounded-sm flex justify-center items-center font-bold text-white'>OM</div>
+            <div className='w-8 h-8 bg-orange-500 rounded-sm flex text-sm justify-center items-center font-bold text-white'>OM</div>
             <h1>Michael.<span className='text-orange-500 font-bold'>Dev</span></h1>
           </div>
           <Badge className={"lg:flex hidden bg-green-500/5 border border-green-500/30 py-2.5 text-green-500 backdrop-blur-sm "}><div className="w-2 h-2 rounded-full bg-green-500"><div className="w-2 h-2 rounded-full bg-green-500 animate-ping"></div></div>Available for jobs</Badge>
         </div>
 
-        <div className={`${flexStyle}`}>
+        <div className={`${flexStyle} gap-2 `}>
           <ul className='hidden lg:flex items-center gap-10 lg:mr-10 bg-gray-500/10 shadow backdrop-blur-xs px-3 py-2 rounded-2xl'>
             {
               links.map((link) => (
@@ -66,10 +66,10 @@ const Navbar = () => {
 
 
 
-          <div className='lg:hidden block space-x-2'>
+          <div className='lg:hidden block space-x-'>
 
             <DropdownMenu>
-              <DropdownMenuTrigger render={<Button variant="outline" />}>
+              <DropdownMenuTrigger render={<Button variant="outline" size='sm' />}>
                 <Menu />
               </DropdownMenuTrigger>
               <DropdownMenuContent>

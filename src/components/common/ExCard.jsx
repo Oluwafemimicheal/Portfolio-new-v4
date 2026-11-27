@@ -4,12 +4,11 @@ import React from 'react'
 const ExCard = ({ experienceData }) => {
   return (
     <div className='flex items-start gap-3 h-auto w-full'>
-      <div className='flex flex-col items-center gap-1'>
+      <div className='hidden lg:flex flex-col items-center gap-1'>
         <div className='w-5 h-5 border-2 border-gray-900/50 rounded-full bg-gray-900/20 flex justify-center items-center'>
           <div className='w-2 h-2 bg-gray-900 rounded-full'></div>
         </div>
         <div className='w-0.5 h-full bg-gray-900 rounded-2xl'>
-
         </div>
       </div>
 
@@ -17,7 +16,7 @@ const ExCard = ({ experienceData }) => {
       <div className='w-full bg-gray-500/5 border border-gray-500/10 hover:border-orange-500/40 rounded-2xl p-5 h-auto hover:bg-orange-500/10 transition-all shadow flex flex-col gap-5'>
 
         {/* heading */}
-        <header className='flex justify-between items-start gap-10'>
+        <header className='flex justify-between flex-wrap items-start lg:gap-10 gap-2'>
           <div>
             <h2 className='text-lg font-bold'>{experienceData?.title}</h2>
             <p className='font-semibold text-orange-500 text-sm'>{experienceData?.organization}</p>

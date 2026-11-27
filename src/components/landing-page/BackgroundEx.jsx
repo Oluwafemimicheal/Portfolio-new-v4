@@ -93,8 +93,8 @@ const BackgroundEx = () => {
       <div className="flex lg:flex-row flex-col justify-between gap-10">
         <div className="space-y-5">
 
-          <div className="mb-10">
-            <div className="flex justify-start items-center gap-5">
+          <div className="lg:mb-10 mb-5">
+            <div className="flex justify-start items-center lg:gap-5 gap-2">
               <div className='w-10 h-10 bg-orange-500/30 rounded-lg flex justify-center items-center'>
                 <Workflow size={24} />
               </div>
@@ -113,8 +113,8 @@ const BackgroundEx = () => {
 
         <div className="space-y-5 lg:w-200 w-full">
 
-          <div className="mb-10">
-            <div className="flex justify-start items-center gap-5">
+          <div className="lg:mb-10 mb-5">
+            <div className="flex justify-start items-center lg:gap-5 gap-2">
               <div className='w-10 h-10 bg-orange-500/30 rounded-lg flex justify-center items-center'>
                 <GraduationCap size={24} />
               </div>
