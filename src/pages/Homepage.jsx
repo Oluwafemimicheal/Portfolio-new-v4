@@ -11,9 +11,9 @@ const Homepage = () => {
     <div>
       <Hero/>
       <About />
-      <Product/>
-      <WorkFlow/>
-      <Faq />
+      {/* <Product/> */}
+      {/* <WorkFlow/> */}
+      {/* <Faq /> */}
       <BackgroundEx />
       <Contact />
     </div>
