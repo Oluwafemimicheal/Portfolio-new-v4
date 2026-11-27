@@ -8,7 +8,7 @@ const Footer = () => {
   return (
     <section id="footer" className="pt-10 flex justify-between items-center  px-5 lg:px-0 lg:w-300 mx-auto py-10">
       <div className="flex items-center gap-5 ">
-        <h1 className="text-muted-foreground text-xs"> <span className="text-white">Oluwafemi Michael</span>  | <span>&copy; {new Date().getFullYear()} All rights reserved. Designed & built for production.</span></h1>
+        <h1 className="text-muted-foreground text-xs"> <span>Oluwafemi Michael</span>  | <span>&copy; {new Date().getFullYear()} All rights reserved. Designed & built for production.</span></h1>
       </div>
 
       <div className="inline-flex">

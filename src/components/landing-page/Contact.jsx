@@ -4,6 +4,7 @@ import { Copy, MessageCircle } from 'lucide-react'
 import Card from '../common/Card'
 import { FaLinkedinIn } from 'react-icons/fa'
 import Heading from '../common/heading'
+import { CgArrowLeft, CgArrowRight } from 'react-icons/cg'
 
 
 
@@ -49,20 +50,23 @@ const Contact = () => {
           <Heading topText={"let's connect"} sectionText={"Get In Touch"} desc={"I am actively open to mid-level Full-Stack Software Engineer roles, high-impact contract opportunities, and international engineering teams."} />
         </div>
 
-        <div className='bg-gray-500/5 border border-gray-500/10 rounded-2xl py-10 px-30 shadow flex flex-col gap-10 justify-center items-center'>
+        <div className='bg-gray-500/5 border border-gray-500/10 rounded-2xl py-10 lg:px-30 px-10 shadow flex flex-col gap-10 justify-center items-center'>
           <div className='w-12 h-12 bg-orange-500/30 rounded-lg flex justify-center items-center'>
             <MessageCircle size={30} />
           </div>
 
           <div className='text-center'>
-            <h2 className='text-2xl font-bold'>Start a Conversation</h2>
-            <p className='text-muted-foreground text-sm px-10'>Drop an email to discuss engineering roles, project architectures, or collaboration opportunities.</p>
+            <h2 className='lg:text-2xl font-bold'>Start a Conversation</h2>
+            <p className='text-muted-foreground text-sm lg:px-10'>Drop an email to discuss engineering roles, project architectures, or collaboration opportunities.</p>
           </div>
 
-          <div className='bg-gray-500/5 border border-gray-500/10 rounded-lg p-3 shadow flex justify-center items-center gap-2 text-xs'>
-            <p className='pr-10'>oluwafemicu@gmail.com</p>
-            <button className='flex items-center p-1 gap-1 bg-orange-500 cursor-pointer hover:bg-orange-500 text-white rounded-sm text-xs'><Copy size={10} />Copy</button>
-            <button className='flex items-center p-1 gap-1 bg-orange-500 cursor-pointer hover:bg-orange-500 text-white rounded-sm text-xs'><Copy size={10} />Send Email</button>
+          <div className='bg-gray-500/5 lg:w-auto w-full border border-gray-500/10 rounded-lg p-3 shadow flex lg:flex-row flex-col justify-center items-center gap-2 text-xs'>
+            <p className='lg:pr-10'>oluwafemicu@gmail.com</p>
+
+            <div className='flex items-center gap-3'>
+              <button className='flex items-center p-1.5 px-3 gap-1 bg-orange-500 cursor-pointer hover:bg-orange-500 text-white rounded-sm text-xs'><Copy size={10} />Copy</button>
+              <button className='flex items-center p-1.5 px-3  gap-1 bg-orange-500 cursor-pointer hover:bg-orange-500 text-white rounded-sm text-xs'><CgArrowRight size={10} />Send Email</button>
+            </div>
           </div>
         </div>
 
@@ -71,7 +75,7 @@ const Contact = () => {
             socialPlatform.map((data, index) => (
               <Card key={index} link={data} />
             ))
-          }          
+          }
         </div>
       </div>
 

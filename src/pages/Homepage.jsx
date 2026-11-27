@@ -1,4 +1,5 @@
 import About from "@/components/landing-page/About"
+import BackgroundEx from "@/components/landing-page/BackgroundEx"
 import Contact from "@/components/landing-page/Contact"
 import Faq from "@/components/landing-page/Faq"
 import Hero from "@/components/landing-page/Hero"
@@ -13,6 +14,7 @@ const Homepage = () => {
       <Product/>
       <WorkFlow/>
       <Faq />
+      <BackgroundEx />
       <Contact />
     </div>
   )
