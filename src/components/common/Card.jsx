@@ -42,7 +42,7 @@ export const SkillCard = ({ data }) => {
 
 export const TechCard = ({ data }) => {
   return (
-    <div className='w-full bg-gray-500/5 border border-gray-500/10 hover:border-orange-500/40 rounded-lg p-5 hover:bg-orange-500/10 transition-all shadow flex flex-col gap-2'>
+    <div className='w-full bg-gray-500/5 border border-gray-500/10  rounded-lg p-5 transition-all shadow flex flex-col gap-2'>
 
       <div className='flex items-center gap-3 pb-5 border-b'>
         <div className='w-10 h-10 bg-orange-500/30 rounded-md flex justify-center items-center'>
@@ -55,14 +55,25 @@ export const TechCard = ({ data }) => {
         </div>
       </div>
 
-      <ul className='mt-5'>
+      <ul className='mt-5 grid lg:grid-cols-2 gap-5'>
         {
-          [].map((data, index) => (
-            <li key={index}>{data}</li>
+          data?.stack.map((data, index) => (
+            <TechSkillCard key={index} data={data} />
           ))
         }
       </ul>
     </div>
+  )
+}
+
+export const TechSkillCard = ({ data }) => {
+  return (
+    <li className='w-full bg-gray-500/5 border border-gray-500/10 hover:border-orange-500/40 rounded-lg p-2 hover:bg-orange-500/10 transition-all shadow flex items-center gap-5'>
+      <div className='w-10 h-10 bg-orange-500/30 rounded-md flex justify-center items-center'>
+        {data?.stackIcon}
+      </div>
+      <h3>{data?.stackName}</h3>
+    </li>
   )
 }
 
