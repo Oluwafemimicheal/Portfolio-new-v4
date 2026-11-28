@@ -1,25 +1,26 @@
 import { Code } from 'lucide-react'
 import self from "../../assets/IMG-20261123-WA0021.jpg"
+import { CgArrowBottomRight, CgArrowTopRight } from 'react-icons/cg'
 const AboutCard = () => {
   return (
-    <div className='rounded-lg shadow border border-orange-500/60 bg-linear-180 from-orange-400/30 to-orange-900/30 overflow-hidden lg:w-120 backdrop-blur-xs'>
-      <div className='flex justify-between items-center bg-orange-500 border-b border-orange-500/60 px-5 py-3 '>
+    <div className='rounded-lg shadow  bg-gray-500/5 border border-gray-500/10 overflow-hidden lg:w-100 backdrop-blur-xs'>
+      <div className='flex justify-between items-center bg-gray-500/5  border-b border-gray-500/10 px-5 py-2 '>
         <div className='flex gap-2'>
           <div className='w-3 h-3 bg-red-500 rounded-full'></div>
           <div className='w-3 h-3 bg-orange-900 rounded-full'></div>
           <div className='w-3 h-3 bg-green-500 rounded-full'></div>
         </div>
 
-        <div className='bg-orange-500/20 p-1 rounded-md backdrop-blur-xs flex items-center gap-3 shadow'>
-          <button className='flex items-center p-2 gap-1 bg-orange-400  cursor-pointer hover:bg-orange-500 text-white rounded-sm text-xs'><Code size={14} />developer.ts</button>
-          <button className='flex items-center p-2 gap-1 bg-orange-400 cursor-pointer hover:bg-orange-500 text-white rounded-sm text-xs'><Code size={14} />portrait.png</button>
+        <div className='bg-orange-500/20 p-1.5 rounded-md backdrop-blur-xs flex items-center gap-2 shadow'>
+          <button className='flex items-center p-1.5 gap-1 bg-orange-400  cursor-pointer hover:bg-gray-800 text-white rounded-sm text-[10px]'><Code size={14} />developer.ts</button>
+          <button className='flex items-center p-1.5 gap-1 bg-orange-400 cursor-pointer hover:bg-gray-800 text-white rounded-sm text-[10px]'><CgArrowTopRight size={14} />portrait.png</button>
         </div>
       </div>
 
 
-      <div className=''>
+      <div>
 
-        <div className='flex items-center gap-2 border-b px-5 py-3'>
+        <div className='flex items-center gap-2 border-b px-5 py-2'>
           <div className='w-12 h-12 rounded-lg overflow-hidden border-2 border-orange-500'>
             <img src={self} alt="me" />
           </div>
@@ -34,7 +35,7 @@ const AboutCard = () => {
           </div>
         </div>
 
-        <div className='py-10 px-5'>
+        <div className='py-3 px-5'>
 
 
           <code className='space-y-2'>
@@ -52,11 +53,11 @@ const AboutCard = () => {
 
       </div>
 
-      <div className='flex justify-between items-center bg-orange-500 border-b border-orange-500/60 px-5 py-3 '>
+      <div className='flex justify-between items-center bg-gray-500/5  px-5 py-2 '>
 
 
-        <small>Lagos, NG  Remote Globally</small>
-        <button className='text-xs p-2 rounded-md bg-orange-600 shadow'>Full-Stack</button>
+        <small className='text-xs text-muted-foreground'>Lagos, NG  Remote Globally</small>
+        <button className='text-[10px] p-1.5 rounded-md bg-orange-400 hover:bg-gray-800 shadow'>Full-Stack</button>
       </div>
     </div>
   )

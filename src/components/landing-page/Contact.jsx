@@ -50,7 +50,7 @@ const Contact = () => {
           <Heading topText={"let's connect"} sectionText={"Get In Touch"} desc={"I am actively open to mid-level Full-Stack Software Engineer roles, high-impact contract opportunities, and international engineering teams."} />
         </div>
 
-        <div className='bg-gray-500/5 border border-gray-500/10 rounded-2xl py-10 lg:px-30 px-10 shadow flex flex-col gap-10 justify-center items-center'>
+        <div className='bg-gray-500/5 border border-gray-500/10 rounded-2xl py-10 lg:px-30 px-5 shadow flex flex-col gap-10 justify-center items-center'>
           <div className='w-12 h-12 bg-orange-500/30 rounded-lg flex justify-center items-center'>
             <MessageCircle size={30} />
           </div>

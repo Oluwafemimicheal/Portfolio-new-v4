@@ -1,8 +1,9 @@
+import { Code } from 'lucide-react'
 import React from 'react'
-import {CgArrowTopRight } from 'react-icons/cg'
+import { CgArrowTopRight } from 'react-icons/cg'
 
 
-const Card = ({link}) => {
+const Card = ({ link }) => {
   return (
     <a href={link.link} className='w-full bg-gray-500/5 border border-gray-500/10 hover:border-orange-500/40 rounded-2xl p-5 hover:bg-orange-500/10 transition-all shadow flex flex-col gap-10'>
 
@@ -13,7 +14,7 @@ const Card = ({link}) => {
 
 
         <div className=''>
-          <CgArrowTopRight  />
+          <CgArrowTopRight />
         </div>
 
       </div>
@@ -26,6 +27,42 @@ const Card = ({link}) => {
       </div>
 
     </a>
+  )
+}
+
+export const SkillCard = ({ data }) => {
+  return (
+    <div className='w-full bg-gray-500/5 border border-gray-500/10 hover:border-orange-500/40 rounded-lg p-3 hover:bg-orange-500/10 transition-all shadow flex flex-col gap-2'>
+
+      <h3 className='flex items-center gap-2 font-bold'>{data.icon} {data.title}</h3>
+      <p className='text-sm text-muted-foreground'>{data.desc}</p>
+    </div>
+  )
+}
+
+export const TechCard = ({ data }) => {
+  return (
+    <div className='w-full bg-gray-500/5 border border-gray-500/10 hover:border-orange-500/40 rounded-lg p-5 hover:bg-orange-500/10 transition-all shadow flex flex-col gap-2'>
+
+      <div className='flex items-center gap-3 pb-5 border-b'>
+        <div className='w-10 h-10 bg-orange-500/30 rounded-md flex justify-center items-center'>
+          {data?.icon}
+        </div>
+
+        <div>
+          <h3 className='font-bold text-foreground'>{data?.title}</h3>
+          <p className='text-xs text-muted-foreground'>{data?.desc}</p>
+        </div>
+      </div>
+
+      <ul className='mt-5'>
+        {
+          [].map((data, index) => (
+            <li key={index}>{data}</li>
+          ))
+        }
+      </ul>
+    </div>
   )
 }
 

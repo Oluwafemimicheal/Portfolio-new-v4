@@ -33,7 +33,7 @@ const Hero = () => {
 
           <div className="space-y-2" >
             <h1 className="font-bold text-2xl lg:text-3xl">I Don't Just Build Frontend / Backends - I Solve the Problems Behind Every User Journey.</h1>
-            <p className="text-muted-foreground lg:text-lg">I build web and mobile applications and the scalable systems behind them. From a first interaction in <b className="text-white">TypeScript, React & Next.js</b> to resilient APIs, real-time messaging, and data layers with <b className="text-white">Node.js, Express, Nest, MongoDB and PostgreSQL</b>
+            <p className="text-muted-foreground lg:text-lg">I build web and mobile applications and the scalable systems behind them. From a first interaction in <b className="text-foreground">TypeScript, React & Next.js</b> to resilient APIs, real-time messaging, and data layers with <b className="text-foreground">Node.js, Express, Nest, MongoDB and PostgreSQL</b>
             </p>
           </div>
 
