@@ -1,10 +1,10 @@
-import React from 'react'
+import React, { useState } from 'react'
 import { FaGithub, FaMessage } from 'react-icons/fa6'
 import { Copy, MessageCircle } from 'lucide-react'
 import Card from '../common/Card'
 import { FaLinkedinIn } from 'react-icons/fa'
 import Heading from '../common/heading'
-import { CgArrowLeft, CgArrowRight } from 'react-icons/cg'
+import { CgArrowRight } from 'react-icons/cg'
 
 
 
@@ -32,16 +32,20 @@ const socialPlatform = [
   },
 ]
 
+function CopyButton({ text = "oluwafemicu@gmail.com" }) {
+  const [copied, setCopied] = useState(false);
+
+  const handleCopy = async () => {
+    await navigator.clipboard.writeText(text);
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2000);
+  };
+
+  return <button onClick={handleCopy} className='flex items-center p-1.5 px-3 gap-1 bg-orange-500 cursor-pointer hover:bg-orange-500 text-white rounded-sm text-xs'><Copy size={10} />{copied ? "Copied!" : "Copy"}</button>
+}
+
 const Contact = () => {
 
-  const handleSubmit = (e) => {
-    e.preventDefault()
-    try {
-
-    } catch (error) {
-
-    }
-  }
   return (
     <section className='lg:py-20 py-14' id='contact'>
       <div className='lg:w-220 lg:px-0 mx-auto px-5 space-y-5'>
@@ -64,8 +68,9 @@ const Contact = () => {
             <p className='lg:pr-10'>oluwafemicu@gmail.com</p>
 
             <div className='flex items-center gap-3'>
-              <button className='flex items-center p-1.5 px-3 gap-1 bg-orange-500 cursor-pointer hover:bg-orange-500 text-white rounded-sm text-xs'><Copy size={10} />Copy</button>
-              <button className='flex items-center p-1.5 px-3  gap-1 bg-orange-500 cursor-pointer hover:bg-orange-500 text-white rounded-sm text-xs'><CgArrowRight size={10} />Send Email</button>
+              {CopyButton("oluwafemicu@gmail.com")}
+
+              <a href='mailto:oluwafemicu@gmail.com' className='flex items-center p-1.5 px-3  gap-1 bg-orange-500 cursor-pointer hover:bg-orange-500 text-white rounded-sm text-xs'><CgArrowRight size={10} />Send Email</a>
             </div>
           </div>
         </div>

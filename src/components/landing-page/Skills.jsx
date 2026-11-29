@@ -43,7 +43,7 @@ const techData = [
         stackName: "Tailwind CSS"
       },
       {
-        stackIcon: <TiHtml5 size={24} />,
+        stackIcon: <TiHtml5 className="lg:text-2xl" />,
         stackName: "HTML5/Semantic"
       },
       {
