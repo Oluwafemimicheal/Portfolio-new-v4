@@ -1,10 +1,11 @@
-import React, { useState } from 'react'
+import React, { useRef, useState } from 'react'
 import Heading from '../common/heading'
 import AboutCard from '../common/aboutCard'
 import { ChevronDown, ChevronUp, Code, MemoryStick } from 'lucide-react'
 import { GiTeamIdea } from 'react-icons/gi'
 import { FcMindMap } from 'react-icons/fc'
 import { SkillCard } from '../common/Card'
+import { useScrollReveal } from '@/lib/reveal'
 
 
 const skillDetails = [
@@ -33,6 +34,9 @@ const skillDetails = [
 
 const About = () => {
   const [show, setShow] = useState(false)
+  const ref = useRef(null);
+  useScrollReveal(ref, { selector: ".card", interval: 120 });
+  useScrollReveal(ref);
 
   return (
     <section className='py-20 space-y-10 lg:w-300 w-full px-5 lg:px-0 mx-auto'>
@@ -43,11 +47,9 @@ const About = () => {
       />
 
       <div className='flex justify-between lg:flex-row flex-col items-start lg:gap-16 gap-5'>
-        <div>
+        <div ref={ref}>
           <AboutCard />
-
         </div>
-
 
         <div>
           <div className='space-y-3 text-muted-foreground'>
@@ -70,10 +72,10 @@ const About = () => {
 
           <div className='mt-5'>
             <hr />
-            <div className='grid lg:grid-cols-2 gap-5 mt-5'>
+            <div className='grid lg:grid-cols-2 gap-5 mt-5' ref={ref}>
               {
                 skillDetails.map((data, index) => (
-                  <SkillCard key={index} data={data} />
+                  <SkillCard key={index} cardScroll="card" data={data} />
                 ))
               }
             </div>

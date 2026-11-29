@@ -2,6 +2,8 @@ import { GraduationCap, Workflow } from "lucide-react"
 import ExCard from "../common/ExCard"
 import Heading from "../common/heading"
 import AcCard from "../common/AcCard"
+import { useScrollReveal } from "@/lib/reveal"
+import { useRef } from "react"
 
 const experienceData = [
   {
@@ -85,6 +87,13 @@ const academyData = [
 ]
 
 const BackgroundEx = () => {
+  const refEx = useRef(null);
+  const refAc = useRef(null);
+
+  useScrollReveal(refEx, { selector: ".experience", interval: 120 });
+  useScrollReveal(refAc, { selector: ".academy", interval: 120 });
+
+
   return (
     <section className="py-20 lg:w-300 mx-auto lg:px-0 px-5 space-y-20 ">
       <Heading topText={"Career & Qualifications"} sectionText={"Professional Experience & Education"} desc={"Track record of leadership, contractor engagements, and technical contributions in production environments."} />
@@ -98,17 +107,19 @@ const BackgroundEx = () => {
               <div className='w-10 h-10 bg-orange-500/30 rounded-lg flex justify-center items-center'>
                 <Workflow size={24} />
               </div>
-              <p className="font-bold lg:text-2xl text-lg">Work Experience</p>
+              <p className="font-bold lg:text-2xl text-md">Work Experience</p>
             </div>
           </div>
 
 
           {/* Experience */}
-          {
-            experienceData.map((data, index) => (
-              <ExCard key={index} experienceData={data} />
-            ))
-          }
+          <div ref={refEx} className="space-y-6">
+            {
+              experienceData.map((data, index) => (
+                <ExCard cardScroll={"experience"} key={index} experienceData={data} />
+              ))
+            }
+          </div>
         </div>
 
         <div className="space-y-5 lg:w-200 w-full">
@@ -118,15 +129,18 @@ const BackgroundEx = () => {
               <div className='w-10 h-10 bg-orange-500/30 rounded-lg flex justify-center items-center'>
                 <GraduationCap size={24} />
               </div>
-              <p className="font-bold lg:text-2xl text-lg">Academy Background</p>
+              <p className="font-bold lg:text-2xl text-md">Academy Background</p>
             </div>
           </div>
 
-          {
-            academyData.map((data, index) => (
-              <AcCard key={index} academyData={data} />
-            ))
-          }
+          <div ref={refAc} className="space-y-6">
+            {
+              academyData.map((data, index) => (
+                <AcCard key={index} cardScroll={"academy"} academyData={data} />
+              ))
+            }
+          </div>
+
         </div>
 
       </div>

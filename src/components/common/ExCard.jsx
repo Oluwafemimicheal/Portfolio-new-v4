@@ -1,9 +1,9 @@
 import { Calendar, Map } from 'lucide-react'
 import React from 'react'
 
-const ExCard = ({ experienceData }) => {
+const ExCard = ({ experienceData, cardScroll }) => {
   return (
-    <div className='flex items-start gap-3 h-auto w-full'>
+    <div className={`${cardScroll} flex items-start gap-3 h-auto w-full`}>
       <div className='hidden lg:flex flex-col items-center gap-1'>
         <div className='w-5 h-5 border-2 border-gray-900/50 rounded-full bg-gray-900/20 flex justify-center items-center'>
           <div className='w-2 h-2 bg-gray-900 rounded-full'></div>

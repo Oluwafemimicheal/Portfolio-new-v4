@@ -1,9 +1,9 @@
 import { Calendar } from 'lucide-react'
 import React from 'react'
 
-const AcCard = ({ academyData }) => {
+const AcCard = ({ academyData, cardScroll }) => {
   return (
-    <div className='flex items-start gap-3 h-auto w-full'>
+    <div className={`${cardScroll} flex items-start gap-3 h-auto w-full`}>
       <div className='w-full bg-gray-500/5 border border-gray-500/10 hover:border-orange-500/40 rounded-2xl p-5 h-auto hover:bg-orange-500/10 transition-all shadow flex flex-col gap-5'>
 
         {/* heading */}

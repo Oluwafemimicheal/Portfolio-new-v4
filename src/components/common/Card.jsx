@@ -3,9 +3,9 @@ import React from 'react'
 import { CgArrowTopRight } from 'react-icons/cg'
 
 
-const Card = ({ link }) => {
+const Card = ({ link, cardScroll }) => {
   return (
-    <a href={link.link} className='w-full bg-gray-500/5 border border-gray-500/10 hover:border-orange-500/40 rounded-2xl p-5 hover:bg-orange-500/10 transition-all shadow flex flex-col gap-10'>
+    <a href={link.link} className={`${cardScroll} w-full bg-gray-500/5 border border-gray-500/10 hover:border-orange-500/40 rounded-2xl p-5 hover:bg-orange-500/10 transition-all shadow flex flex-col gap-10`}>
 
       <div className='flex w-full justify-between items-center'>
         <div className='w-10 h-10 bg-orange-500/10 rounded-lg flex justify-center items-center'>
@@ -30,9 +30,9 @@ const Card = ({ link }) => {
   )
 }
 
-export const SkillCard = ({ data }) => {
+export const SkillCard = ({ data, cardScroll }) => {
   return (
-    <div className='w-full bg-gray-500/5 border border-gray-500/10 hover:border-orange-500/40 rounded-lg p-3 hover:bg-orange-500/10 transition-all shadow flex flex-col gap-2'>
+    <div className={`${cardScroll} w-full bg-gray-500/5 border border-gray-500/10 hover:border-orange-500/40 rounded-lg p-3 hover:bg-orange-500/10 transition-all shadow flex flex-col gap-2`}>
 
       <h3 className='flex items-center gap-2 font-bold'>{data.icon} {data.title}</h3>
       <p className='text-sm text-muted-foreground'>{data.desc}</p>
@@ -40,9 +40,9 @@ export const SkillCard = ({ data }) => {
   )
 }
 
-export const TechCard = ({ data }) => {
+export const TechCard = ({ data, cardScroll }) => {
   return (
-    <div className='w-full bg-gray-500/5 border border-gray-500/10  rounded-lg p-5 transition-all shadow flex flex-col gap-2'>
+    <div className={`${cardScroll} w-full bg-gray-500/5 border border-gray-500/10  rounded-lg p-5 transition-all shadow flex flex-col gap-2`}>
 
       <div className='flex items-center gap-3 pb-5 border-b'>
         <div className='w-10 h-10 bg-orange-500/30 rounded-md flex justify-center items-center'>

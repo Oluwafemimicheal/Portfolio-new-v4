@@ -19,6 +19,8 @@ import { SiMongodb } from "react-icons/si";
 import { IoLogoFirebase } from "react-icons/io5";
 import { SiCloudinary } from "react-icons/si";
 import { SiRedis } from "react-icons/si";
+import { useRef } from "react";
+import { useScrollReveal } from "@/lib/reveal";
 
 const techData = [
   {
@@ -144,15 +146,17 @@ const techData = [
 ]
 
 const Skills = () => {
+  const ref = useRef(null);
+  useScrollReveal(ref, { selector: ".card", interval: 120 });
   return (
     <section className="space-y-10 lg:py-20 py-10 lg:w-280 lg:px-0 px-5 mx-auto">
       <Heading topText={"Technical Stack & Competencies"} sectionText={"Technologies I Build Production Software With"} desc={"Comprehensive full-stack engineering toolkit honed across real-time applications, commercial platforms, and scalable web architectures."} />
 
 
-      <div className="grid lg:grid-cols-2 lg:gap-10 gap-5">
+      <div className="grid lg:grid-cols-2 lg:gap-10 gap-5" ref={ref}>
         {
           techData.map((data, index)=> (
-            <TechCard key={index} data={data}/>
+            <TechCard cardScroll="card" key={index} data={data} />
           ))
         }
       </div>
