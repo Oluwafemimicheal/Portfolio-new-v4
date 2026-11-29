@@ -55,7 +55,7 @@ export const TechCard = ({ data }) => {
         </div>
       </div>
 
-      <ul className='mt-5 grid lg:grid-cols-2 gap-5'>
+      <ul className='mt-5 grid grid-cols-2 gap-5'>
         {
           data?.stack.map((data, index) => (
             <TechSkillCard key={index} data={data} />
@@ -68,11 +68,11 @@ export const TechCard = ({ data }) => {
 
 export const TechSkillCard = ({ data }) => {
   return (
-    <li className='w-full bg-gray-500/5 border border-gray-500/10 hover:border-orange-500/40 rounded-lg p-2 hover:bg-orange-500/10 transition-all shadow flex items-center gap-5'>
-      <div className='w-10 h-10 bg-orange-500/30 rounded-md flex justify-center items-center'>
+    <li className='w-full bg-gray-500/5 border border-gray-500/10 hover:border-orange-500/40 rounded-lg p-2 hover:bg-orange-500/10 transition-all shadow flex items-center lg:gap-5 gap-2'>
+      <div className='lg:w-10  lg:h-10 lg:bg-orange-500/30 rounded-md flex justify-center items-center'>
         {data?.stackIcon}
       </div>
-      <h3>{data?.stackName}</h3>
+      <h3 className='text-xs lg:text-md'>{data?.stackName}</h3>
     </li>
   )
 }

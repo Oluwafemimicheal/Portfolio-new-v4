@@ -1,8 +1,7 @@
-import { Database, List, Server } from "lucide-react"
+import { Database } from "lucide-react"
 import Heading from "../common/heading"
-import { FaTools } from "react-icons/fa"
 import { TechCard } from "../common/Card"
-import { FaCss3, FaHtml5, FaJs, FaReact, FaTrailer } from "react-icons/fa6"
+import { FaJs, FaReact, FaTrailer } from "react-icons/fa6"
 import { SiNextdotjs } from "react-icons/si";
 import { RiTailwindCssFill } from "react-icons/ri";
 import { TiHtml5 } from "react-icons/ti";
@@ -19,11 +18,11 @@ import { SiPrisma } from "react-icons/si";
 import { SiMongodb } from "react-icons/si";
 import { IoLogoFirebase } from "react-icons/io5";
 import { SiCloudinary } from "react-icons/si";
-vv
+import { SiRedis } from "react-icons/si";
 
 const techData = [
   {
-    icon: <VscLayers />,
+    icon: <VscLayers size={24} />,
     title: "Frontend Architecture",
     desc: "Component design, reactive state, responsive UX",
     stack: [
@@ -44,8 +43,8 @@ const techData = [
         stackName: "Tailwind CSS"
       },
       {
-        stackIcon: <TiHtml5 />,
-        stackName: "HTML5/Semantic UI"
+        stackIcon: <TiHtml5 size={24} />,
+        stackName: "HTML5/Semantic"
       },
       {
         stackIcon: <BsCss />,
@@ -59,7 +58,7 @@ const techData = [
     desc: "REST APIs, real-time messaging, auth & security",
     stack: [
       {
-        stackIcon: <FaNode />,
+        stackIcon: <FaNode size={24} />,
         stackName: "Node.js"
       },
       {
@@ -98,7 +97,7 @@ const techData = [
         stackName: "MongoDB"
       },
       {
-        stackIcon: <FaTrailer />,
+        stackIcon: <SiRedis />,
         stackName: "Redis"
       },
       {
