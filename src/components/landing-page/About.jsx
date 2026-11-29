@@ -36,7 +36,7 @@ const About = () => {
   const [show, setShow] = useState(false)
   const ref = useRef(null);
   useScrollReveal(ref, { selector: ".card", interval: 120 });
-  useScrollReveal(ref);
+
 
   return (
     <section className='py-20 space-y-10 lg:w-300 w-full px-5 lg:px-0 mx-auto'>
@@ -47,7 +47,7 @@ const About = () => {
       />
 
       <div className='flex justify-between lg:flex-row flex-col items-start lg:gap-16 gap-5'>
-        <div ref={ref}>
+        <div>
           <AboutCard />
         </div>
 
