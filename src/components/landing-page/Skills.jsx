@@ -3,11 +3,27 @@ import Heading from "../common/heading"
 import { FaTools } from "react-icons/fa"
 import { TechCard } from "../common/Card"
 import { FaCss3, FaHtml5, FaJs, FaReact, FaTrailer } from "react-icons/fa6"
-import { FcNext } from "react-icons/fc"
+import { SiNextdotjs } from "react-icons/si";
+import { RiTailwindCssFill } from "react-icons/ri";
+import { TiHtml5 } from "react-icons/ti";
+import { BsCss } from "react-icons/bs";
+import { FaServer } from "react-icons/fa6";
+import { FaNode } from "react-icons/fa";
+import { SiNestjs } from "react-icons/si";
+import { SiExpress } from "react-icons/si";
+import { HiServer } from "react-icons/hi";
+import { GrSettingsOption } from "react-icons/gr";
+import { VscLayers } from "react-icons/vsc";
+import { BiLogoPostgresql } from "react-icons/bi";
+import { SiPrisma } from "react-icons/si";
+import { SiMongodb } from "react-icons/si";
+import { IoLogoFirebase } from "react-icons/io5";
+import { SiCloudinary } from "react-icons/si";
+vv
 
 const techData = [
   {
-    icon: <List/>,
+    icon: <VscLayers />,
     title: "Frontend Architecture",
     desc: "Component design, reactive state, responsive UX",
     stack: [
@@ -20,46 +36,46 @@ const techData = [
         stackName: "React"
       },
       {
-        stackIcon: <FcNext />,
+        stackIcon: <SiNextdotjs />,
         stackName: "Next.js"
       },
       {
-        stackIcon: <FaTrailer />,
+        stackIcon: <RiTailwindCssFill />,
         stackName: "Tailwind CSS"
       },
       {
-        stackIcon: <FaHtml5 />,
+        stackIcon: <TiHtml5 />,
         stackName: "HTML5/Semantic UI"
       },
       {
-        stackIcon: <FaCss3 />,
+        stackIcon: <BsCss />,
         stackName: "CSS/SCSS"
       },
     ]
   },
   {
-    icon: <Server/>,
+    icon: <FaServer />,
     title: "Backend & API Systems",
     desc: "REST APIs, real-time messaging, auth & security",
     stack: [
       {
-        stackIcon: <FaJs />,
+        stackIcon: <FaNode />,
         stackName: "Node.js"
       },
       {
-        stackIcon: <FaReact />,
+        stackIcon: <SiNestjs />,
         stackName: "Nest.js"
       },
       {
-        stackIcon: <FcNext />,
+        stackIcon: <SiExpress />,
         stackName: "Express.js"
       },
       {
-        stackIcon: <FaCss3 />,
+        stackIcon: <HiServer />,
         stackName: "RESTful APIs"
       },
       {
-        stackIcon: <FaCss3 />,
+        stackIcon: <GrSettingsOption />,
         stackName: "JWT Auth & RBAC"
       },
     ]
@@ -70,62 +86,62 @@ const techData = [
     desc: "Relational SQL, document databases, caching & ORMs",
     stack: [
       {
-        stackIcon: <FaJs />,
-        stackName: "JavaScript"
+        stackIcon: <BiLogoPostgresql />,
+        stackName: "PostgresSQL"
       },
       {
-        stackIcon: <FaReact />,
-        stackName: "React"
+        stackIcon: <SiPrisma />,
+        stackName: "PrismaORM"
       },
       {
-        stackIcon: <FcNext />,
-        stackName: "Next.js"
-      },
-      {
-        stackIcon: <FaTrailer />,
-        stackName: "Tailwind CSS"
-      },
-      {
-        stackIcon: <FaHtml5 />,
-        stackName: "HTML5/Semantic UI"
-      },
-      {
-        stackIcon: <FaCss3 />,
-        stackName: "CSS/SCSS"
-      },
-    ]
-  },
-  {
-    icon: <FaTools/>,
-    title: "DevOps & Workflow Tooling",
-    desc: "Containerization, CI/CD, Git workflows & environments",
-    stack: [
-      {
-        stackIcon: <FaJs />,
-        stackName: "JavaScript"
-      },
-      {
-        stackIcon: <FaReact />,
-        stackName: "React"
-      },
-      {
-        stackIcon: <FcNext />,
-        stackName: "Next.js"
+        stackIcon: <SiMongodb />,
+        stackName: "MongoDB"
       },
       {
         stackIcon: <FaTrailer />,
-        stackName: "Tailwind CSS"
+        stackName: "Redis"
       },
       {
-        stackIcon: <FaHtml5 />,
-        stackName: "HTML5/Semantic UI"
+        stackIcon: <IoLogoFirebase />,
+        stackName: "Firebase Firestore"
       },
       {
-        stackIcon: <FaCss3 />,
-        stackName: "CSS/SCSS"
+        stackIcon: <SiCloudinary />,
+        stackName: "Cloudinary CDN"
       },
     ]
   },
+  // {
+  //   icon: <FaTools/>,
+  //   title: "DevOps & Workflow Tooling",
+  //   desc: "Containerization, CI/CD, Git workflows & environments",
+  //   stack: [
+  //     {
+  //       stackIcon: <FaJs />,
+  //       stackName: "Docker"
+  //     },
+  //     {
+  //       stackIcon: <FaReact />,
+  //       stackName: "Git"
+  //     },
+  //     {
+  //       stackIcon: <FcNext />,
+  //       stackName: "Github Workflow"
+  //     },
+  //     {
+  //       stackIcon: <FaTrailer />,
+  //       stackName: "Vercel Deployments"
+  //     },
+  //     {
+  //       stackIcon: <FaHtml5 />,
+  //       stackName: "Render Cloud"
+  //     },
+  //     {
+  //       stackIcon: <FaCss3 />,
+  //       stackName: "Linux / Bash CLI"
+  //     },
+  //   ]
+  // },
 ]
 
 const Skills = () => {

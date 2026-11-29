@@ -3,7 +3,7 @@ const Heading = ({topText, sectionText, desc}) => {
   return (
     <header className="space-y-2 lg:w-140 text-center mx-auto">
       <h4 className='text-xs text-orange-500 uppercase'>{topText}</h4>
-      <h1 className='text-foreground text-3xl font-bold'>{sectionText}</h1>
+      <h1 className='text-foreground lg:text-3xl text-2xl font-bold'>{sectionText}</h1>
       <p className='text-muted-foreground text-md'>{desc}</p>
     </header>
   )
