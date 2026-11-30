@@ -73,7 +73,7 @@ const Projects = () => {
           projectData.length === 0 ?
 
             <div className="w-full flex flex-col h-80 justify-center items-center bg-orange-500/10 border-orange-500/30 backdrop-blur-xs rounded-2xl border-2 border-dotted">
-              <div className="flex flex-col h-80 justify-center items-center gap-2 w-80  mx-auto text-center">
+              <div className="flex flex-col h-80 justify-center items-center p-10 gap-2 w-80  mx-auto text-center">
                 <VscLayers size={50} className="text-muted-foreground " />
                 <h4 className="text-md font-semibold">No systems matching category “All”</h4>
                 <p className="text-xs text-muted-foreground">Try adjusting your search query or switch categories to explore other production systems.</p>
