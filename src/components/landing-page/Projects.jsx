@@ -1,0 +1,92 @@
+import { Grid, Grid2X2, List, Search, Wifi } from "lucide-react";
+import { GrSystem } from "react-icons/gr";
+import Heading from "../common/heading";
+import { VscLayers } from "react-icons/vsc";
+
+
+
+const projectData = []
+
+
+const Projects = () => {
+  return (
+    <section className="py-20 space-y-10 lg:w-300 w-full px-5 lg:px-0 mx-auto">
+
+      {/* Heading  */}
+      <Heading
+        topText={"SYSTEMS & ARCHITECTURE PRODUCTION PLATFORMS"}
+        sectionText={"Featured Full-Stack Developed Systems"}
+        desc={"Production ready web applications, low-latency messaging platforms, and distributed microservices managed live through my administrative control plane."}
+      />
+
+      {/* project summary plane */}
+      <div className="lg:w-260 w-full mx-auto hidden lg:flex justify-between items-center border p-3 border-orange-500/20 bg-orange-500/10 backdrop-blur-xs rounded-lg text-muted-foreground">
+
+        <div className="flex items-center text-xs gap-5">
+          <span className="flex items-center gap-1"><div className="w-2 h-2 bg-green-500 animate-pulse rounded-full"></div>Control Plane: Active Sync</span>
+          <span className="flex items-center gap-1"><GrSystem size={14} /> Total System: 0</span>
+          <span className="flex items-center gap-1"><Wifi size={14} /> Live Developments: 0</span>
+        </div>
+
+        <div>
+          <p className="text-xs">View Mode: <span>dual-pane showcase</span></p>
+        </div>
+      </div>
+
+      {/* project selection */}
+      <div className="flex lg:flex-row flex-col justify-between items-center gap-5">
+
+        <div className="lg:w-max w-full flex justify-between items-center gap-1 border p-1.5 border-orange-500/20 bg-orange-500/10 backdrop-blur-xs rounded-lg">
+
+          <button className="text-xs w-max hover:bg-orange-500 p-1.5 lg:px-3 px-5 rounded-sm transition cursor-pointer">
+            All <span className=" px-1 rounded-full bg-orange-500/20 text-xs">0</span>
+          </button>
+          <button className="text-xs w-max hover:bg-orange-500 p-1.5 lg:px-3 px-5 rounded-sm transition cursor-pointer">
+            Frontend <span className=" px-1 rounded-full bg-orange-500/20 text-xs">0</span>
+          </button>
+          <button className="text-xs w-max hover:bg-orange-500 p-1.5 lg:px-3 px-5 rounded-sm transition cursor-pointer">
+            Backend <span className=" px-1 rounded-full bg-orange-500/20 text-xs">0</span>
+          </button>
+
+        </div>
+
+        <div className="flex items-center gap-3 lg:w-auto w-full ">
+          <div className="lg:w-auto w-full">
+            <div className="flex items-center gap-2 border p-2 border-orange-500/20 bg-orange-500/10 backdrop-blur-xs rounded-lg">
+              <Search size={14} className="text-muted-foreground" />
+              <input type="search" placeholder="filter by tech (e.g, React, Node.js)" className="w-59 text-sm outline-none " />
+            </div>
+          </div>
+
+          <div className="hidden lg:flex items-center gap-1  border p-1 border-orange-500/20 bg-orange-500/10 backdrop-blur-xs rounded-lg">
+            <span className="bg-orange-500/10 p-1.5 rounded-sm"><List size={16} /></span>
+            <span className=" p-1.5 rounded-sm"><Grid2X2 size={16} /></span>
+          </div>
+        </div>
+
+      </div>
+
+      {/* Project view */}
+
+      <div>
+        {
+          projectData.length === 0 ?
+
+            <div className="w-full flex flex-col h-80 justify-center items-center bg-orange-500/10 border-orange-500/30 backdrop-blur-xs rounded-2xl border-2 border-dotted">
+              <div className="flex flex-col h-80 justify-center items-center gap-2 w-80  mx-auto text-center">
+                <VscLayers size={50} className="text-muted-foreground " />
+                <h4 className="text-md font-semibold">No systems matching category “All”</h4>
+                <p className="text-xs text-muted-foreground">Try adjusting your search query or switch categories to explore other production systems.</p>
+              </div>
+            </div>
+            :
+            <div></div>
+        }
+      </div>
+
+    </section>
+
+  )
+}
+
+export default Projects;
