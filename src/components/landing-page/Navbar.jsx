@@ -72,7 +72,7 @@ const Navbar = () => {
           <div className='lg:hidden block space-x-'>
 
             <DropdownMenu>
-              <DropdownMenuTrigger render={<Button variant="outline" size='sm' />}>
+              <DropdownMenuTrigger render={<Button variant="outline" size='sm' className={"bg-transparent!"} />}>
                 <Menu />
               </DropdownMenuTrigger>
               <DropdownMenuContent className={"z-99"}>

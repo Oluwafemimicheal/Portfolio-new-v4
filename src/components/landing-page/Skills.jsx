@@ -46,7 +46,7 @@ const techData = [
       },
       {
         stackIcon: <TiHtml5 className="lg:text-2xl" />,
-        stackName: "HTML5/Semantic"
+        stackName: "HTML5"
       },
       {
         stackIcon: <BsCss />,
