@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import { ModeToggle } from '../ui/ModeToggle'
-import Logo from "/my-logo transparent.png"
-import { DropdownMenu, DropdownMenuContent, DropdownMenuGroup, DropdownMenuItem, DropdownMenuLabel, DropdownMenuTrigger } from '../ui/dropdown-menu'
+import { DropdownMenu, DropdownMenuContent, DropdownMenuGroup, DropdownMenuItem, DropdownMenuTrigger } from '../ui/dropdown-menu'
 import { Button } from '../ui/button'
 import { Menu } from 'lucide-react'
 import { Badge } from '../ui/badge'
@@ -49,7 +48,7 @@ const Navbar = () => {
   }, [])
 
   return (
-    <header className={`${scroll ? "fixed" : "fixed backdrop-blur-sm"} top-0 left-0 w-full z-99`}>
+    <header className={`${scroll ? "fixed" : "fixed backdrop-blur-sm"} top-0 left-0 w-full z-20`}>
       <nav className={`${flexStyle} px-5 lg:px-0 lg:w-300 mx-auto py-3`}>
         <div className='w-14 lg:w-20 flex items-center gap-10'>
           <div className='flex items-center gap-2'>
@@ -76,7 +75,7 @@ const Navbar = () => {
               <DropdownMenuTrigger render={<Button variant="outline" size='sm' />}>
                 <Menu />
               </DropdownMenuTrigger>
-              <DropdownMenuContent>
+              <DropdownMenuContent className={"z-99"}>
                 <DropdownMenuGroup>
                   {
                     links.map((link) => (

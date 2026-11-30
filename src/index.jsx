@@ -14,7 +14,6 @@ export {default as ContactSection} from "./components/landing-page/Contact"
 export {default as FaqSection} from "./components/landing-page/Faq" 
 export {default as HeroSection} from "./components/landing-page/Hero" 
 export { default as NavbarSection } from "./components/landing-page/Navbar"
-export {default as WorkFlowSection} from "./components/landing-page/WorkFlow" 
 export {default as FooterSection} from "./components/landing-page/Footer"
 
 
