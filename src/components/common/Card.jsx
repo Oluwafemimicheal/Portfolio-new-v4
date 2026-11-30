@@ -45,7 +45,7 @@ export const TechCard = ({ data, cardScroll }) => {
     <div className={`${cardScroll} w-full bg-gray-500/5 border border-gray-500/10  rounded-lg p-5 transition-all shadow flex flex-col gap-2`}>
 
       <div className='flex items-center gap-3 pb-5 border-b'>
-        <div className='w-10 h-10 bg-orange-500/30 rounded-md flex justify-center items-center'>
+        <div className='px-1 w-10 h-10 bg-orange-500/30 rounded-md flex justify-center items-center'>
           {data?.icon}
         </div>
 
