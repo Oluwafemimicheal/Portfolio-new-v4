@@ -95,7 +95,7 @@ const BackgroundEx = () => {
 
 
   return (
-    <section className="py-20 lg:w-300 mx-auto lg:px-0 px-5 space-y-20 ">
+    <section className="py-20 lg:w-300 mx-auto lg:px-0 px-5 space-y-20" id="experience">
       <Heading topText={"Career & Qualifications"} sectionText={"Professional Experience & Education"} desc={"Track record of leadership, contractor engagements, and technical contributions in production environments."} />
 
 

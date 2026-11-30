@@ -149,7 +149,7 @@ const Skills = () => {
   const ref = useRef(null);
   useScrollReveal(ref, { selector: ".card", interval: 120 });
   return (
-    <section className="space-y-10 lg:py-20 py-10 lg:w-280 lg:px-0 px-5 mx-auto">
+    <section className="space-y-10 lg:py-20 py-10 lg:w-280 lg:px-0 px-5 mx-auto" id="skills">
       <Heading topText={"Technical Stack & Competencies"} sectionText={"Technologies I Build Production Software With"} desc={"Comprehensive full-stack engineering toolkit honed across real-time applications, commercial platforms, and scalable web architectures."} />
 
 

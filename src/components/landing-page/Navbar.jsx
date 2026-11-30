@@ -12,12 +12,16 @@ export const links = [
     title: "About"
   },
   {
-    id: "project",
-    title: "Project"
+    id: "skills",
+    title: "Skills"
   },
   {
-    id: "how-i-work",
-    title: "How i work"
+    id: "projects",
+    title: "Projects"
+  },
+  {
+    id: "experience",
+    title: "Experience"
   },
   {
     id: "contact",

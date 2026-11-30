@@ -39,7 +39,7 @@ const About = () => {
 
 
   return (
-    <section className='py-20 space-y-10 lg:w-300 w-full px-5 lg:px-0 mx-auto'>
+    <section className='py-20 space-y-10 lg:w-300 w-full px-5 lg:px-0 mx-auto' id="about">
       <Heading
         topText={"Engineering Philosophy & Background"}
         sectionText={"Building With Craftsmanship & Business Focus"}

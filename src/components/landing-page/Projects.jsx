@@ -10,7 +10,7 @@ const projectData = []
 
 const Projects = () => {
   return (
-    <section className="py-20 space-y-10 lg:w-300 w-full px-5 lg:px-0 mx-auto">
+    <section className="py-20 space-y-10 lg:w-300 w-full px-5 lg:px-0 mx-auto" id="projects">
 
       {/* Heading  */}
       <Heading
