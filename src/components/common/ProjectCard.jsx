@@ -1,6 +1,7 @@
 import { ArrowUpLeftFromSquareIcon, ArrowUpRight, ArrowUpRightFromSquareIcon, Lock, Wifi } from 'lucide-react'
 import React from 'react'
 import { FaGithub, FaReact } from 'react-icons/fa6'
+import projectDefault from "../../assets/Asset 2.png"
 
 const ProjectCard = ({ project }) => {
   return (
@@ -16,11 +17,11 @@ const ProjectCard = ({ project }) => {
             <div className='w-3 h-3 rounded-full bg-orange-500'></div>
             <div className='w-3 h-3 rounded-full bg-green-500'></div>
 
-            <p className='ml-3 text-xs font-mono text-foreground'>SYS-01</p>
+            <p className='ml-3 text-xs font-mono text-foreground'>SYS-{project?.priorityLevel}</p>
           </div>
 
           <div className='bg-gray-200/5 py-1.5 px-4 rounded-md'>
-            <a href={project?.liveLink} className='flex items-center gap-2 font-mono'><Lock size={13} color='orange' /> <p className='text-sm text-muted-foreground'>https:// <b className='text-foreground'>{project?.liveLink.replace("https://", "")}</b></p></a>
+            <a href={project?.liveLink} className='flex items-center gap-2 font-mono'><Lock size={13} color='orange' /> <p className='text-sm text-muted-foreground'>https://<b className='text-foreground'>{project?.liveLink.replace("https://", "")}</b></p></a>
           </div>
 
 
@@ -31,18 +32,20 @@ const ProjectCard = ({ project }) => {
         </div>
 
         {/* Project image */}
-        <div className='grow relative'>
-          <div className='w-full h-full hover:bg-black/10 flex justify-center items-center group transition'>
+        <div className='grow relative flex justify-center items-center overflow-hidden'>
+          <div className='absolute top-0 left-0 w-full h-full hover:bg-black/10 flex justify-center items-center group transition z-10'>
             <button className='flex items-center gap-1 group-hover:opacity-100 opacity-0 bg-orange-400 text-xs p-2 rounded-md cursor-pointer shadow'>
               <ArrowUpLeftFromSquareIcon size={14} /> Insect Architecture & specs
             </button>
           </div>
-          <div className='absolute left-5 top-5 space-x-3 text-[10px] font-semibold'>
+          <div className='absolute left-5 top-5 space-x-3 text-[10px] font-semibold z-10'>
             <button className='uppercase py-1.5 px-2 bg-gray-500/5 rounded-sm'>Web</button>
             <button className='uppercase py-1.5 px-2 bg-orange-500 rounded-sm'>featured system</button>
           </div>
 
-          <img src={project?.image} alt={project?.projectName} />
+          <div className='w-full h-full overflow-hidden flex justify-center items-center scale-125'>
+            <img src={project?.image === "" ? projectDefault : project?.image} alt={project?.projectName} />
+          </div>
         </div>
 
         {/* Bottom bar */}
@@ -64,7 +67,7 @@ const ProjectCard = ({ project }) => {
       <div className='flex-2 bg-gray-500/5 backdrop-blur-xs p-5 space-y-4'>
 
         <div className='flex justify-between items-center uppercase text-xs'>
-          <h4 className='text-orange-500 font-semibold capitalize'>{project?.category} Architecture</h4>
+          <h4 className='text-orange-500 font-semibold capitalize text-sm'>{project?.category} Architecture</h4>
           <p className='font-mono text-muted-foreground'>Priority: #{project?.priorityLevel}</p>
         </div>
 
@@ -118,7 +121,6 @@ const ProjectCard = ({ project }) => {
               }
             </div>
           </div>
-
 
         </div>
 

@@ -23,8 +23,8 @@ const projectData = [
     desc: "Developed a full-stack SaaS platform for freelancers to manage clients, track projects, and monitor revenue. Built with React and Node.js, featuring secure email verification, dynamic data visualization, and automated workflows",
     image: "",
     projectType: "Frontend Architecture",
-    priorityLevel: "1",
-    category: "frontend",
+    priorityLevel: "2",
+    category: "Full stack",
     liveLink: "https://ellanutsandoil.com",
     githubRepositoryLink: "",
     interfaceClient: ["Wordpress", "CSS3", "HTML3"],
@@ -51,8 +51,8 @@ const Projects = () => {
 
         <div className="flex items-center text-xs gap-5">
           <span className="flex items-center gap-1"><div className="w-2 h-2 bg-green-500 animate-pulse rounded-full"></div>Control Plane: Active Sync</span>
-          <span className="flex items-center gap-1"><GrSystem size={14} /> Total System: 0</span>
-          <span className="flex items-center gap-1"><Wifi size={14} /> Live Developments: 0</span>
+          <span className="flex items-center gap-1"><GrSystem size={14} /> Total System: {projectData.length}</span>
+          <span className="flex items-center gap-1"><Wifi size={14} /> Live Developments: {projectData.length} </span>
         </div>
 
         <div>
