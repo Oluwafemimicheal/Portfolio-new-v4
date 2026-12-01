@@ -52,7 +52,9 @@ const Projects = () => {
   const [category, setCategory] = useState("all")
 
   const projects = category === "all" ? projectData : projectData.filter((data) => data.category === category)
-  console.log(projects)
+
+  const backend = projectData.filter((data) => data.category === "backend")
+  const frontend = projectData.filter((data) => data.category === "frontend")
 
   return (
     <section className="py-20 space-y-10 lg:w-300 w-full px-5 lg:px-0 mx-auto" id="projects">
@@ -84,13 +86,13 @@ const Projects = () => {
         <div className="lg:w-max w-full flex justify-between items-center gap-1 border p-1.5 border-orange-500/20 bg-orange-500/10 backdrop-blur-xs rounded-lg">
 
           <button onClick={() => setCategory("all")} className="text-xs w-max hover:bg-orange-500 p-1.5 lg:px-3 px-5 rounded-sm transition cursor-pointer">
-            All <span className=" px-1 rounded-full bg-orange-500/20 text-xs">0</span>
+            All <span className=" px-1 rounded-full bg-orange-500/20 text-xs">{projectData.length}</span>
           </button>
           <button onClick={() => setCategory("frontend")} className="text-xs w-max hover:bg-orange-500 p-1.5 lg:px-3 px-5 rounded-sm transition cursor-pointer">
-            Frontend <span className=" px-1 rounded-full bg-orange-500/20 text-xs">0</span>
+            Frontend <span className=" px-1 rounded-full bg-orange-500/20 text-xs">{frontend.length}</span>
           </button>
           <button onClick={() => setCategory("backend")} className="text-xs w-max hover:bg-orange-500 p-1.5 lg:px-3 px-5 rounded-sm transition cursor-pointer">
-            Backend <span className=" px-1 rounded-full bg-orange-500/20 text-xs">{projects.length}</span>
+            Backend <span className=" px-1 rounded-full bg-orange-500/20 text-xs">{backend.length}</span>
           </button>
 
         </div>
