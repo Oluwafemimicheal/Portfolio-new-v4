@@ -2,7 +2,8 @@ import { Grid2X2, List, Search, Wifi } from "lucide-react";
 import { GrSystem } from "react-icons/gr";
 import Heading from "../common/heading";
 import ProjectCard from "../common/ProjectCard";
-// import ProjectCard from "../common/ProjectCard";
+import { useState } from "react";
+import { VscLayers } from "react-icons/vsc";
 
 const projectData = [
   {
@@ -19,12 +20,25 @@ const projectData = [
     dataInfrastructure: ["MongoDB", "External API"]
   },
   {
+    projectName: "NextAcademy",
+    desc: "Developed a full-stack SaaS platform for freelancers to manage clients, track projects, and monitor revenue. Built with React and Node.js, featuring secure email verification, dynamic data visualization, and automated workflows",
+    image: "",
+    projectType: "Frontend Architecture",
+    priorityLevel: "1",
+    category: "backend",
+    liveLink: "",
+    githubRepositoryLink: "",
+    interfaceClient: ["React", "TypeScript", "Tailwind", "Tanstack"],
+    apiServices: ["Node.js", "Nest.js"],
+    dataInfrastructure: ["PostgresSQL", "Redis"]
+  },
+  {
     projectName: "Ella Oil & Nut (E-commerce)",
     desc: "Developed a full-stack SaaS platform for freelancers to manage clients, track projects, and monitor revenue. Built with React and Node.js, featuring secure email verification, dynamic data visualization, and automated workflows",
     image: "",
     projectType: "Frontend Architecture",
     priorityLevel: "2",
-    category: "Full stack",
+    category: "frontend",
     liveLink: "https://ellanutsandoil.com",
     githubRepositoryLink: "",
     interfaceClient: ["Wordpress", "CSS3", "HTML3"],
@@ -34,8 +48,12 @@ const projectData = [
 ]
 
 
-
 const Projects = () => {
+  const [category, setCategory] = useState("all")
+
+  const projects = category === "all" ? projectData : projectData.filter((data) => data.category === category)
+  console.log(projects)
+
   return (
     <section className="py-20 space-y-10 lg:w-300 w-full px-5 lg:px-0 mx-auto" id="projects">
 
@@ -65,14 +83,14 @@ const Projects = () => {
 
         <div className="lg:w-max w-full flex justify-between items-center gap-1 border p-1.5 border-orange-500/20 bg-orange-500/10 backdrop-blur-xs rounded-lg">
 
-          <button className="text-xs w-max hover:bg-orange-500 p-1.5 lg:px-3 px-5 rounded-sm transition cursor-pointer">
+          <button onClick={() => setCategory("all")} className="text-xs w-max hover:bg-orange-500 p-1.5 lg:px-3 px-5 rounded-sm transition cursor-pointer">
             All <span className=" px-1 rounded-full bg-orange-500/20 text-xs">0</span>
           </button>
-          <button className="text-xs w-max hover:bg-orange-500 p-1.5 lg:px-3 px-5 rounded-sm transition cursor-pointer">
+          <button onClick={() => setCategory("frontend")} className="text-xs w-max hover:bg-orange-500 p-1.5 lg:px-3 px-5 rounded-sm transition cursor-pointer">
             Frontend <span className=" px-1 rounded-full bg-orange-500/20 text-xs">0</span>
           </button>
-          <button className="text-xs w-max hover:bg-orange-500 p-1.5 lg:px-3 px-5 rounded-sm transition cursor-pointer">
-            Backend <span className=" px-1 rounded-full bg-orange-500/20 text-xs">0</span>
+          <button onClick={() => setCategory("backend")} className="text-xs w-max hover:bg-orange-500 p-1.5 lg:px-3 px-5 rounded-sm transition cursor-pointer">
+            Backend <span className=" px-1 rounded-full bg-orange-500/20 text-xs">{projects.length}</span>
           </button>
 
         </div>
@@ -101,7 +119,7 @@ const Projects = () => {
         <div>
 
           {
-            projectData.length === 0 ?
+            projects.length === 0 ?
 
               <div className="w-full flex flex-col h-80 justify-center items-center bg-orange-500/10 border-orange-500/30 backdrop-blur-xs rounded-2xl border-2 border-dotted">
                 <div className="flex flex-col h-80 justify-center items-center lg:p-0 p-10 gap-2 w-80  mx-auto text-center">
@@ -113,7 +131,7 @@ const Projects = () => {
               :
               <div className="space-y-5">
                 {
-                  projectData.map((data, index) => (
+                  projects.map((data, index) => (
                     <ProjectCard key={index} project={data} />
                   ))
                 }
