@@ -36,7 +36,7 @@ const Navbar = () => {
 
   useEffect(() => {
     function scroll() {
-      return window.scrollY < 150 ? setScroll(true) : setScroll(false)
+      return window.scrollY < 50 ? setScroll(true) : setScroll(false)
     }
 
     window.addEventListener("scroll", scroll)
@@ -48,7 +48,7 @@ const Navbar = () => {
   }, [])
 
   return (
-    <header className={`${scroll ? "fixed" : "fixed backdrop-blur-sm"} top-0 left-0 w-full z-20`}>
+    <header className={`${scroll ? "fixed" : "fixed backdrop-blur-sm shadow"} top-0 left-0 w-full z-60`}>
       <nav className={`${flexStyle} px-5 lg:px-0 lg:w-300 mx-auto py-3`}>
         <div className='w-14 lg:w-20 flex items-center gap-10'>
           <div className='flex items-center gap-2'>
@@ -75,7 +75,7 @@ const Navbar = () => {
               <DropdownMenuTrigger render={<Button variant="outline" size='sm' className={"bg-transparent!"} />}>
                 <Menu />
               </DropdownMenuTrigger>
-              <DropdownMenuContent className={"z-99"}>
+              <DropdownMenuContent className={"z-99 mt-5"}>
                 <DropdownMenuGroup>
                   {
                     links.map((link) => (

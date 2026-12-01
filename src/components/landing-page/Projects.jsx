@@ -2,6 +2,7 @@ import { Grid, Grid2X2, List, Search, Wifi } from "lucide-react";
 import { GrSystem } from "react-icons/gr";
 import Heading from "../common/heading";
 import { VscLayers } from "react-icons/vsc";
+import ProjectCard from "../common/ProjectCard";
 
 
 
@@ -69,19 +70,26 @@ const Projects = () => {
       {/* Project view */}
 
       <div>
-        {
-          projectData.length === 0 ?
+        <ProjectCard />
 
-            <div className="w-full flex flex-col h-80 justify-center items-center bg-orange-500/10 border-orange-500/30 backdrop-blur-xs rounded-2xl border-2 border-dotted">
-              <div className="flex flex-col h-80 justify-center items-center lg:p-0 p-10 gap-2 w-80  mx-auto text-center">
-                <VscLayers size={50} className="text-muted-foreground " />
-                <h4 className="text-md font-semibold">No systems matching category “All”</h4>
-                <p className="text-xs text-muted-foreground">Try adjusting your search query or switch categories to explore other production systems.</p>
+        {/* <div>
+
+          {
+            projectData.length === 0 ?
+
+              <div className="w-full flex flex-col h-80 justify-center items-center bg-orange-500/10 border-orange-500/30 backdrop-blur-xs rounded-2xl border-2 border-dotted">
+                <div className="flex flex-col h-80 justify-center items-center lg:p-0 p-10 gap-2 w-80  mx-auto text-center">
+                  <VscLayers size={50} className="text-muted-foreground " />
+                  <h4 className="text-md font-semibold">No systems matching category “All”</h4>
+                  <p className="text-xs text-muted-foreground">Try adjusting your search query or switch categories to explore other production systems.</p>
+                </div>
               </div>
-            </div>
-            :
-            <div></div>
-        }
+              :
+              <div>
+
+              </div>
+          }
+        </div> */}
       </div>
 
     </section>
