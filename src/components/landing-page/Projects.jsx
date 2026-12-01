@@ -1,12 +1,38 @@
-import { Grid, Grid2X2, List, Search, Wifi } from "lucide-react";
+import { Grid2X2, List, Search, Wifi } from "lucide-react";
 import { GrSystem } from "react-icons/gr";
 import Heading from "../common/heading";
-import { VscLayers } from "react-icons/vsc";
 import ProjectCard from "../common/ProjectCard";
+// import ProjectCard from "../common/ProjectCard";
 
+const projectData = [
+  {
+    projectName: "MichAcademy",
+    desc: "Developed a full-stack SaaS platform for freelancers to manage clients, track projects, and monitor revenue. Built with React and Node.js, featuring secure email verification, dynamic data visualization, and automated workflows",
+    image: "",
+    projectType: "Frontend Architecture",
+    priorityLevel: "1",
+    category: "frontend",
+    liveLink: "",
+    githubRepositoryLink: "",
+    interfaceClient: ["React", "TypeScript", "Tailwind", "Tanstack"],
+    apiServices: ["Node.js", "Express"],
+    dataInfrastructure: ["MongoDB", "External API"]
+  },
+  {
+    projectName: "Ella Oil & Nut (E-commerce)",
+    desc: "Developed a full-stack SaaS platform for freelancers to manage clients, track projects, and monitor revenue. Built with React and Node.js, featuring secure email verification, dynamic data visualization, and automated workflows",
+    image: "",
+    projectType: "Frontend Architecture",
+    priorityLevel: "1",
+    category: "frontend",
+    liveLink: "https://ellanutsandoil.com",
+    githubRepositoryLink: "",
+    interfaceClient: ["Wordpress", "CSS3", "HTML3"],
+    apiServices: ["PHP"],
+    dataInfrastructure: ["MySQL", "Hostinger"]
+  }
+]
 
-
-const projectData = []
 
 
 const Projects = () => {
@@ -55,7 +81,7 @@ const Projects = () => {
           <div className="lg:w-auto w-full">
             <div className="flex items-center gap-2 border p-2 border-orange-500/20 bg-orange-500/10 backdrop-blur-xs rounded-lg">
               <Search size={14} className="text-muted-foreground" />
-              <input type="search" placeholder="filter by tech (e.g, React, Node.js)" className="w-59 text-sm outline-none " />
+              <input type="search" placeholder="filter by tech (e.g, React, Node.js)" className="w-full lg:w-59 text-sm outline-none " />
             </div>
           </div>
 
@@ -70,9 +96,9 @@ const Projects = () => {
       {/* Project view */}
 
       <div>
-        <ProjectCard />
 
-        {/* <div>
+
+        <div>
 
           {
             projectData.length === 0 ?
@@ -85,11 +111,15 @@ const Projects = () => {
                 </div>
               </div>
               :
-              <div>
-
+              <div className="space-y-5">
+                {
+                  projectData.map((data, index) => (
+                    <ProjectCard key={index} project={data} />
+                  ))
+                }
               </div>
           }
-        </div> */}
+        </div>
       </div>
 
     </section>

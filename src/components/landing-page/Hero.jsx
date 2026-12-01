@@ -8,7 +8,7 @@ import { Badge } from "../ui/badge"
 const Hero = () => {
   return (
 
-    <section className=" hero overflow-hidden! -z-10">
+    <section className=" hero overflow-hidden! -z-10" id="home">
       <div className="overlay lg:pt-16 lg:pb-30 lg:h-auto h-screen  flex justify-center items-center">
         <div className="z-30 px-5 lg:px-0 lg:w-200 mx-auto flex flex-col justify-center items-center text-center space-y-8 pt-20 relative ">
 
