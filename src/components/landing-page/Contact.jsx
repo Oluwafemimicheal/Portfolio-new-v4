@@ -20,15 +20,15 @@ const socialPlatform = [
   {
     icon: <FaGithub size={20} />,
     socialName: "Github",
-    link: "www.linkedin.com",
-    linkName: "Famich8765",
+    link: "https://github.com/Oluwafemimicheal",
+    linkName: "Oluwafemimicheal",
     desc: "Code repositories & contributions"
   },
   {
     icon: <FaLinkedinIn size={20} />,
     socialName: "Twitter",
     link: "https://x.com/Emily4pf",
-    linkName: "@oluwafemich_Tech",
+    linkName: "@oluwafemi_techx",
     desc: "Tech insights & developer updates"
   },
 ]
