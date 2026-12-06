@@ -2,7 +2,7 @@ import { TypeAnimation } from "react-type-animation"
 
 export const HeroCard = ({ htext, firstText, secondText, thirdText, icon, position }) => {
   return <div className={`${position} w-100 h-auto flex items-start gap-4 absolute bg-black/20  backdrop-blur-xs border-2 border-orange-500 rounded-lg shadow p-5`}>
-    <div className="p-2 rounded-sm bg-gray-800 backdrop-blur-xs w-auto h-auto flex-1">{icon}</div>
+    <div className="p-2 rounded-sm bg-orange-500/30 backdrop-blur-xs w-auto h-auto flex-1">{icon}</div>
 
     <div className=" flex-9">
       <h2 className="text-foreground font-semibold font-mono">{htext}</h2>

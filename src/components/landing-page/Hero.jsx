@@ -1,4 +1,4 @@
-import { ArrowDown, Award, BoxesLinked, BoxesLinkedIcon, Code2Icon, GitBranch, Link2, ProjectorIcon, } from "lucide-react"
+import { ArrowDown, Award, BoxesLinked, BoxesLinkedIcon, Briefcase, Code2Icon, Folder, GitBranch, Link2, ProjectorIcon, } from "lucide-react"
 import { Link } from "react-router-dom"
 import picture from "../../assets/IMG-20261123-WA0021.jpg"
 import { PrimaryBtn, SecondaryBtn } from "../common/button"
@@ -69,7 +69,7 @@ const Hero = () => {
             <div className="relative">
               <HeroCard
                 position={"-left-120 -top-30"}
-                icon={<ProjectorIcon size={30} />}
+                icon={<Folder size={30} />}
                 htext={"Projects"}
                 firstText={"Instructor Hub Application Dashboard"}
                 secondText={"NextMark Dashboard System"}
@@ -87,7 +87,7 @@ const Hero = () => {
 
               <HeroCard
                 position={"-left-120 -bottom-54"}
-                icon={<Code2Icon size={30} />}
+                icon={<Briefcase size={30} />}
                 htext={"Career Path"} firstText={"Software Engineer"}
                 secondText={"Full-stack Instructor"}
                 thirdText={"Full-stack Developer"} />
