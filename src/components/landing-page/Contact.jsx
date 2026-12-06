@@ -13,8 +13,8 @@ const socialPlatform = [
   {
     icon: <FaLinkedinIn size={20} />,
     socialName: "LinkedIn",
-    link: "www.linkedin.com",
-    linkName: "oluwafemi_mich32432",
+    link: "https://www.linkedin.com/in/oluwafemi-michael-17227b245",
+    linkName: "oluwafemi-michael-17227b245",
     desc: "Connect for opportunities"
   },
   {
@@ -27,8 +27,8 @@ const socialPlatform = [
   {
     icon: <FaLinkedinIn size={20} />,
     socialName: "Twitter",
-    link: "www.linkedin.com",
-    linkName: "@femich_Tech",
+    link: "https://x.com/Emily4pf",
+    linkName: "@oluwafemich_Tech",
     desc: "Tech insights & developer updates"
   },
 ]
