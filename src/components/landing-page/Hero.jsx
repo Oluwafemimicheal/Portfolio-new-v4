@@ -38,7 +38,7 @@ const Hero = () => {
           </div>
 
           <div className="flex items-center justify-center flex-wrap gap-5">
-            <a href="#project">
+            <a href="#projects">
               <PrimaryBtn text="Explore my project" icon={<ArrowDown size={16} />} />
             </a>
 
@@ -47,7 +47,7 @@ const Hero = () => {
             </a>
 
 
-            <Link to={'https//googlegrive.com'} className="flex items-center text-muted-foreground p-2 font-semibold text-sm lg:text-lg  lg:text-md hover:text-orange-400"><Award />Credentials</Link>
+            {/* <Link to={'https//googlegrive.com'} className="flex items-center text-muted-foreground p-2 font-semibold text-sm lg:text-lg  lg:text-md hover:text-orange-400"><Award />Credentials</Link> */}
           </div>
 
 
