@@ -42,9 +42,10 @@ const Hero = () => {
               <PrimaryBtn text="Explore my project" icon={<ArrowDown size={16} />} />
             </a>
 
-            <a href="../../assets/file/OLUWAFEMI MICHAEL JINADU - PROFESSIONAL RESUME.pdf" target="_blank" download>
+            <a href="../../assets/file/OLUWAFEMI MICHAEL JINADU - PROFESSIONAL RESUME.pdf" target="_blank" download="OLUWAFEMI MICHAEL JINADU - PROFESSIONAL RESUME">
               <SecondaryBtn text="View CV" icon={<Link2 size={16} />} />
             </a>
+
 
 
             {/* <Link to={'https//googlegrive.com'} className="flex items-center text-muted-foreground p-2 font-semibold text-sm lg:text-lg  lg:text-md hover:text-orange-400"><Award />Credentials</Link> */}
