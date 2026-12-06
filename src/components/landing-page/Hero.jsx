@@ -11,7 +11,7 @@ const Hero = () => {
 
     <section className=" hero overflow-hidden! -z-10" id="home">
       <div className="overlay lg:pt-16 lg:pb-30 lg:h-auto h-screen  flex justify-center items-center">
-        <div className="lg:w-300 mx-auto w-full px-5 lg:px-0 flex justify-between overflow-hidden relative">
+        <div className="lg:w-300 mx-auto w-full lg:px-0 flex justify-between overflow-hidden relative">
           <div className="z-30 px-5 lg:px-0 mx-auto flex flex-col lg:justify-start justify-center lg:items-start items-center lg:text-left text-center space-y-8 pt-20 relative">
 
             <Badge className={"lg:hidden  bg-green-500/5 border border-green-500/30 py-2.5 text-green-500 backdrop-blur-sm "}><div className="w-2 h-2 rounded-full bg-green-500"><div className="w-2 h-2 rounded-full bg-green-500 animate-ping"></div></div>Available for work</Badge>
