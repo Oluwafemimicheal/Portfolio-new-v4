@@ -42,7 +42,7 @@ const Hero = () => {
               <PrimaryBtn text="Explore my project" icon={<ArrowDown size={16} />} />
             </a>
 
-            <a href="../../assets/file/OLUWAFEMI MICHAEL JINADU - PROFESSIONAL RESUME.pdf" target="_blank" download="OLUWAFEMI MICHAEL JINADU - PROFESSIONAL RESUME">
+            <a href="/public/OLUWAFEMI MICHAEL JINADU - PROFESSIONAL RESUME.pdf" target="_blank" download="/public/OLUWAFEMI MICHAEL JINADU - PROFESSIONAL RESUME.pdf">
               <SecondaryBtn text="View CV" icon={<Link2 size={16} />} />
             </a>
 
