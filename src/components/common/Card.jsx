@@ -5,7 +5,7 @@ import { CgArrowTopRight } from 'react-icons/cg'
 
 const Card = ({ link, cardScroll }) => {
   return (
-    <a href={link.link} className={`${cardScroll} w-full bg-gray-500/5 border border-gray-500/10 hover:border-orange-500/40 rounded-2xl p-5 hover:bg-orange-500/10 transition-all shadow flex flex-col gap-10`}>
+    <a href={link.link} target='_blank' className={`${cardScroll} w-full bg-gray-500/5 border border-gray-500/10 hover:border-orange-500/40 rounded-2xl p-5 hover:bg-orange-500/10 transition-all shadow flex flex-col gap-10`}>
 
       <div className='flex w-full justify-between items-center'>
         <div className='w-10 h-10 bg-orange-500/10 rounded-lg flex justify-center items-center'>

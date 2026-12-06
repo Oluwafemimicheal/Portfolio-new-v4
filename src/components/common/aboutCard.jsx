@@ -42,19 +42,50 @@ const AboutCard = () => {
           </div>
         </div>
 
-        <div className='py-3 px-5'>
+        <div className="py-3 px-5">
+          <pre className="overflow-x-auto whitespace-pre-wrap font-mono text-sm leading-7">
+            <code>
+              <span className="text-purple-400">const</span>{" "}
+              <span className="text-blue-400">developer</span>{" "}
+              <span className="text-white">= {"{"}</span>
+              {"\n"}
 
+              {"  "}<span className="text-sky-400">role</span>
+              <span className="text-white">: </span>
+              <span className="text-green-400">'Full-Stack & Instructor'</span>,
+              {"\n"}
 
-          <code className='space-y-2'>
-            <p>const developer =</p>
-            <p className='text-sm text-blue-700'>role: <span className='text-green-500'>'Full-Stack & Instructor',</span></p>
-            <p className='text-sm text-blue-700'>frontend: <span className='text-green-500'>'JS', 'TS', 'React', 'Next',</span></p>
-            <p className='text-sm text-blue-700'>backend: <span className='text-green-500'>'Node', 'Express', 'Nest', 'Python',</span> </p>
-            <p className='text-sm text-blue-700'>database: <span className='text-green-500'>'Postgres', 'Prisma', 'MongoDB', 'Mongoose', 'Redis',</span></p>
-            <p className='text-sm text-blue-700'>productionScale: <span className='text-green-500'>'1,000+ active users',</span></p>
-            <p className='text-sm text-blue-700'>delivery:  <span className='text-green-500'>async () = 'Clean, Tested & Scalable'</span>'</p>
-          </code>
+              {"  "}<span className="text-sky-400">frontend</span>
+              <span className="text-white">: </span>
+              <span className="text-green-400">['JS', 'TS', 'React', 'Next']</span>,
+              {"\n"}
 
+              {"  "}<span className="text-sky-400">backend</span>
+              <span className="text-white">: </span>
+              <span className="text-green-400">['Node', 'Express', 'Nest', 'Python']</span>,
+              {"\n"}
+
+              {"  "}<span className="text-sky-400">database</span>
+              <span className="text-white">: </span>
+              <span className="text-green-400">['Postgres', 'Prisma', 'MongoDB', 'Mongoose', 'Redis']</span>,
+              {"\n"}
+
+              {"  "}<span className="text-sky-400">productionScale</span>
+              <span className="text-white">: </span>
+              <span className="text-orange-300">'1,000+ active users'</span>,
+              {"\n"}
+
+              {"  "}<span className="text-sky-400">delivery</span>
+              <span className="text-white">: </span>
+              <span className="text-purple-400">async</span>{" "}
+              <span className="text-yellow-300">()</span>{" "}
+              <span className="text-purple-400">=&gt;</span>{" "}
+              <span className="text-green-400">'Clean, Tested & Scalable'</span>
+              {"\n"}
+
+              <span className="text-white">{"}"}</span>;
+            </code>
+          </pre>
         </div>
 
 

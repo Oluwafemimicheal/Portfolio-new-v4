@@ -1,6 +1,6 @@
 import { ArrowUpLeftFromSquareIcon, ArrowUpRight, ArrowUpRightFromSquareIcon, Lock, Wifi } from 'lucide-react'
 import React from 'react'
-import { FaGithub, FaReact } from 'react-icons/fa6'
+import { FaCode, FaGithub, FaReact } from 'react-icons/fa6'
 import projectDefault from "../../assets/Asset 2.png"
 
 const ProjectCard = ({ project }) => {
@@ -77,58 +77,74 @@ const ProjectCard = ({ project }) => {
         </div>
 
         <div className='border-y border-orange-500/30 py-5 space-y-5'>
+
+          {
+
+          }
           <div className='space-y-2'>
             <p className='text-[12px] font-mono uppercase text-muted-foreground'>01. Interface & Client</p>
 
-            <div className='flex flex-wrap gap-2'>
-              {
-                project?.interfaceClient?.map((data, index) => (
-                  <div key={index} className='border border-orange-500/30 rounded-md bg-orange-500/5 backdrop-blur-xs flex items-center gap-2 w-max flex-wrap text-sm py-0.5 px-2'>
-                    <FaReact />
-                    <p>{data}</p>
-                  </div>
-                ))
-              }
-            </div>
+            {
+              project?.interfaceClient?.length > 0 && <div className='flex flex-wrap gap-2'>
+                {
+                  project?.interfaceClient?.map((data, index) => (
+                    <div key={index} className='border border-orange-500/30 rounded-md bg-orange-500/5 backdrop-blur-xs flex items-center gap-2 w-max flex-wrap text-sm py-0.5 px-2'>
+                      <FaCode />
+                      <p>{data}</p>
+                    </div>
+                  ))
+                }
+              </div>
+            }
+
           </div>
 
-          <div className='space-y-2'>
-            <p className='text-[12px] font-mono uppercase text-muted-foreground'>02. Api & Services</p>
 
-            <div className='flex flex-wrap gap-2'>
-              {
-                project?.apiServices?.map((data, index) => (
-                  <div key={index} className='border border-orange-500/30 rounded-md bg-orange-500/5 backdrop-blur-xs flex items-center gap-2 w-max flex-wrap text-sm py-0.5 px-2'>
-                    <FaReact />
+          {
+            project?.apiServices?.length > 0 && <div className='space-y-2'>
+              <p className='text-[12px] font-mono uppercase text-muted-foreground'>02. Api & Services</p>
+
+              <div className='flex flex-wrap gap-2'>
+                {
+                  project?.apiServices?.map((data, index) => (
+                    <div key={index} className='border border-orange-500/30 rounded-md bg-orange-500/5 backdrop-blur-xs flex items-center gap-2 w-max flex-wrap text-sm py-0.5 px-2'>
+                      <FaCode />
+                      <p>{data}</p>
+                    </div>
+                  ))
+                }
+              </div>
+            </div>
+          }
+
+          {project?.dataInfrastructure?.length > 0 && (
+            <div className='space-y-2'>
+              <p className='text-[12px] font-mono uppercase text-muted-foreground'>
+                03. Data & Infrastructure
+              </p>
+
+              <div className='flex flex-wrap gap-2'>
+                {project.dataInfrastructure.map((data, index) => (
+                  <div
+                    key={index}
+                    className='border border-orange-500/30 rounded-md bg-orange-500/5 backdrop-blur-xs flex items-center gap-2 w-max flex-wrap text-sm py-0.5 px-2'
+                  >
+                    <i><FaCode /></i>
                     <p>{data}</p>
                   </div>
-                ))
-              }
+                ))}
+              </div>
             </div>
-          </div>
+          )}
 
-          <div className='space-y-2'>
-            <p className='text-[12px] font-mono uppercase text-muted-foreground'>03. Data & Infrastructure</p>
-
-            <div className='flex flex-wrap gap-2'>
-              {
-                project?.dataInfrastructure?.map((data, index) => (
-                  <div key={index} className='border border-orange-500/30 rounded-md bg-orange-500/5 backdrop-blur-xs flex items-center gap-2 w-max flex-wrap text-sm py-0.5 px-2'>
-                    <FaReact />
-                    <p>{data}</p>
-                  </div>
-                ))
-              }
-            </div>
-          </div>
 
         </div>
 
 
         <div>
           <div className='my-5 flex items-center gap-2'>
-            <a href='' className='bg-orange-500 text-foreground flex items-center gap-2 py-1.5 px-2 rounded-md text-xs cursor-pointer hover:-translate-y-0.5 transition-all'>Launch Live App <ArrowUpRightFromSquareIcon size={14} /></a>
-            <button className='bg-gray-100/5 text-foreground flex items-center gap-2 py-1.5 px-2 rounded-md text-xs cursor-pointer hover:-translate-y-0.5 transition-all'><FaGithub size={14} /> Repository </button>
+            <a href={project?.liveLink} target='_blank' className='bg-orange-500 text-foreground flex items-center gap-2 py-1.5 px-2 rounded-md text-xs cursor-pointer hover:-translate-y-0.5 transition-all'>Launch Live App <ArrowUpRightFromSquareIcon size={14} /></a>
+            <a href={project?.githubRepositoryLink} target='_blank' className='bg-gray-100/5 text-foreground flex items-center gap-2 py-1.5 px-2 rounded-md text-xs cursor-pointer hover:-translate-y-0.5 transition-all'><FaGithub size={14} /> Repository </a>
           </div>
 
           <button className='text-xs flex items-center gap-2 text-orange-500 hover:-translate-y-0.5 transition-all cursor-pointer'>Spec & Deep Live <ArrowUpRight size={14} /></button>

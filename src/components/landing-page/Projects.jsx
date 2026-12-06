@@ -4,27 +4,29 @@ import Heading from "../common/heading";
 import ProjectCard from "../common/ProjectCard";
 import { useState } from "react";
 import { VscLayers } from "react-icons/vsc";
+import project1 from "../../assets/image.png"
+import project2 from "../../assets/Screenshot 2026-12-06 153733.png"
 
 const projectData = [
   {
-    projectName: "MichAcademy",
+    projectName: "Instructor Hub",
     desc: "Developed a full-stack SaaS platform for freelancers to manage clients, track projects, and monitor revenue. Built with React and Node.js, featuring secure email verification, dynamic data visualization, and automated workflows",
-    image: "",
+    image: project1,
     projectType: "Frontend Architecture",
     priorityLevel: "1",
     category: "frontend",
-    liveLink: "",
-    githubRepositoryLink: "",
-    interfaceClient: ["React", "TypeScript", "Tailwind", "Tanstack"],
-    apiServices: ["Node.js", "Express"],
-    dataInfrastructure: ["MongoDB", "External API"]
+    liveLink: "https://instructorhub.netlify.app/",
+    githubRepositoryLink: "https://github.com/Oluwafemimicheal/instructor-hub",
+    interfaceClient: ["React", "Tailwind", "Shacn UI", "Zustand"],
+    apiServices: [],
+    dataInfrastructure: []
   },
   {
     projectName: "NextAcademy",
     desc: "Developed a full-stack SaaS platform for freelancers to manage clients, track projects, and monitor revenue. Built with React and Node.js, featuring secure email verification, dynamic data visualization, and automated workflows",
     image: "",
     projectType: "Frontend Architecture",
-    priorityLevel: "1",
+    priorityLevel: "2",
     category: "backend",
     liveLink: "",
     githubRepositoryLink: "",
@@ -35,9 +37,9 @@ const projectData = [
   {
     projectName: "Ella Oil & Nut (E-commerce)",
     desc: "Developed a full-stack SaaS platform for freelancers to manage clients, track projects, and monitor revenue. Built with React and Node.js, featuring secure email verification, dynamic data visualization, and automated workflows",
-    image: "",
+    image: project2,
     projectType: "Frontend Architecture",
-    priorityLevel: "2",
+    priorityLevel: "3",
     category: "frontend",
     liveLink: "https://ellanutsandoil.com",
     githubRepositoryLink: "",
