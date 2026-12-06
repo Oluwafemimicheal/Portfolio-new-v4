@@ -38,16 +38,24 @@ const Hero = () => {
           </div>
 
           <div className="flex items-center justify-center flex-wrap gap-5">
-            <PrimaryBtn text="Explore my project" icon={<ArrowDown size={16} />} />
-            <SecondaryBtn text="View CV" icon={<Link2 size={16} />} />
+            <a href="#project">
+              <PrimaryBtn text="Explore my project" icon={<ArrowDown size={16} />} />
+            </a>
+
+            <a href="../../assets/file/OLUWAFEMI MICHAEL JINADU - PROFESSIONAL RESUME.pdf" target="_blank" download>
+              <SecondaryBtn text="View CV" icon={<Link2 size={16} />} />
+            </a>
+
 
             <Link to={'https//googlegrive.com'} className="flex items-center text-muted-foreground p-2 font-semibold text-sm lg:text-lg  lg:text-md hover:text-orange-400"><Award />Credentials</Link>
           </div>
 
+
+          {/* Social CTA */}
           <div className="flex items-center gap-5">
             <h3 className="uppercase font-semibold lg:text-sm text-xs text-muted-foreground">Verified Profile:</h3>
-            <Link to={"https://github.com/Oluwafemimicheal"} className="flex items-center gap-1 text-muted-foreground text-sm lg:text-lg hover:text-orange-400"><FaGithub />Github</Link>
-            <Link to={"https://www.linkedin.com/in/oluwafemi-michael-17227b245"} className="flex items-center gap-1 text-muted-foreground text-sm lg:text-lg  hover:text-orange-400"><FaLinkedin />LinkedIn</Link>
+            <a href={"https://github.com/Oluwafemimicheal"} target="_blank" className="flex items-center gap-1 text-muted-foreground text-sm lg:text-lg hover:text-orange-400"><FaGithub />Github</a>
+            <a href={"https://www.linkedin.com/in/oluwafemi-michael-17227b245"} target="_blank" className="flex items-center gap-1 text-muted-foreground text-sm lg:text-lg  hover:text-orange-400"><FaLinkedin />LinkedIn</a>
           </div>
 
         </div>
