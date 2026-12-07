@@ -47,56 +47,61 @@ const Hero = () => {
                 <PrimaryBtn text="Explore my project" icon={<ArrowDown size={16} />} />
               </a>
 
-              <a href="/public/OLUWAFEMI MICHAEL JINADU - PROFESSIONAL RESUME.pdf" target="_blank" download="/public/OLUWAFEMI MICHAEL JINADU - PROFESSIONAL RESUME.pdf">
-                <SecondaryBtn text="View CV" icon={<File size={16} />} />
+              <a
+                href="/OLUWAFEMI MICHAEL JINADU - PROFESSIONAL RESUME.pdf"
+                download="Oluwafemi_Michael_Jinadu_Resume.pdf"
+              >
+                Download Resume
               </a>
-
-            </div>
-
-
-            {/* Social CTA */}
-            <div className="flex items-center gap-5">
-              <h3 className="uppercase font-semibold lg:text-sm text-xs text-muted-foreground">Verified Profile:</h3>
-              <a href={"https://github.com/Oluwafemimicheal"} target="_blank" className="flex items-center gap-1 text-muted-foreground text-sm lg:text-lg hover:text-orange-400"><FaGithub />Github</a>
-              <a href={"https://www.linkedin.com/in/oluwafemi-michael-17227b245"} target="_blank" className="flex items-center gap-1 text-muted-foreground text-sm lg:text-lg  hover:text-orange-400"><FaLinkedin />LinkedIn</a>
-            </div>
+              <SecondaryBtn text="View CV" icon={<File size={16} />} />
+            </a>
 
           </div>
 
-          <div className="hidden flex-3 lg:flex justify-end items-center relative overflow-hidden">
-            <div className="relative">
-              <HeroCard
-                position={"-left-120 -top-30"}
-                icon={<Folder size={30} />}
-                htext={"Projects"}
-                firstText={"Instructor Hub Application Dashboard"}
-                secondText={"NextMark Dashboard System"}
-                thirdText={"Ella Nut and Oil E-commence Platform"} />
+
+          {/* Social CTA */}
+          <div className="flex items-center gap-5">
+            <h3 className="uppercase font-semibold lg:text-sm text-xs text-muted-foreground">Verified Profile:</h3>
+            <a href={"https://github.com/Oluwafemimicheal"} target="_blank" className="flex items-center gap-1 text-muted-foreground text-sm lg:text-lg hover:text-orange-400"><FaGithub />Github</a>
+            <a href={"https://www.linkedin.com/in/oluwafemi-michael-17227b245"} target="_blank" className="flex items-center gap-1 text-muted-foreground text-sm lg:text-lg  hover:text-orange-400"><FaLinkedin />LinkedIn</a>
+          </div>
+
+        </div>
+
+        <div className="hidden flex-3 lg:flex justify-end items-center relative overflow-hidden">
+          <div className="relative">
+            <HeroCard
+              position={"-left-120 -top-30"}
+              icon={<Folder size={30} />}
+              htext={"Projects"}
+              firstText={"Instructor Hub Application Dashboard"}
+              secondText={"NextMark Dashboard System"}
+              thirdText={"Ella Nut and Oil E-commence Platform"} />
 
 
-              <HeroCard
-                position={"-left-100"}
-                icon={<PiStudent size={30} />}
-                htext={"Students"}
-                firstText={"I have also trained and mentored 36 students"}
-                secondText={"I have also trained and mentored 36 students"}
-                thirdText={"I have also trained and mentored 36 students"} />
+            <HeroCard
+              position={"-left-100"}
+              icon={<PiStudent size={30} />}
+              htext={"Students"}
+              firstText={"I have also trained and mentored 36 students"}
+              secondText={"I have also trained and mentored 36 students"}
+              thirdText={"I have also trained and mentored 36 students"} />
 
 
-              <HeroCard
-                position={"-left-120 -bottom-54"}
-                icon={<Briefcase size={30} />}
-                htext={"Career Path"} firstText={"Software Engineer"}
-                secondText={"Full-stack Instructor"}
-                thirdText={"Full-stack Developer"} />
+            <HeroCard
+              position={"-left-120 -bottom-54"}
+              icon={<Briefcase size={30} />}
+              htext={"Career Path"} firstText={"Software Engineer"}
+              secondText={"Full-stack Instructor"}
+              thirdText={"Full-stack Developer"} />
 
-            </div>
           </div>
         </div>
       </div>
+    </div>
 
 
-    </section>
+    </section >
   )
 }
 
