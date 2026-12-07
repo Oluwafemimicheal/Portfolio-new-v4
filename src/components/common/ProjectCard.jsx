@@ -2,66 +2,70 @@ import { ArrowUpLeftFromSquareIcon, ArrowUpRight, ArrowUpRightFromSquareIcon, Lo
 import React from 'react'
 import { FaCode, FaGithub, FaReact } from 'react-icons/fa6'
 import projectDefault from "../../assets/Asset 2.png"
+import { cn } from 'cn'
 
-const ProjectCard = ({ project }) => {
+const ProjectCard = ({ project, mode }) => {
   return (
-    <div className='flex lg:flex-row flex-col border h-auto lg:h-130 border-bg-gray-500/5 rounded-lg shadow overflow-hidden relative'>
+    <div className={cn(mode ? 'h-auto' : 'lg:h-130', 'flex lg:flex-row flex-col border h-auto border-bg-gray-500/5 rounded-lg shadow overflow-hidden relative')}>
 
       {/* Project view  */}
-      <div className='flex-3 hidden lg:flex flex-col border-r bg-gray-500/5'>
+      {
+        !mode && <div className={cn('flex-3 hidden lg:flex flex-col border-r bg-gray-500/5')}>
 
-        {/* Top bar */}
-        <div className='bg-gray-500/5 py-3 px-5 hidden lg:flex justify-between items-center'>
-          <div className='flex items-center gap-2'>
-            <div className='w-3 h-3 rounded-full bg-red-500'></div>
-            <div className='w-3 h-3 rounded-full bg-orange-500'></div>
-            <div className='w-3 h-3 rounded-full bg-green-500'></div>
+          {/* Top bar */}
+          <div className='bg-gray-500/5 py-3 px-5 hidden lg:flex justify-between items-center'>
+            <div className='flex items-center gap-2'>
+              <div className='w-3 h-3 rounded-full bg-red-500'></div>
+              <div className='w-3 h-3 rounded-full bg-orange-500'></div>
+              <div className='w-3 h-3 rounded-full bg-green-500'></div>
 
-            <p className='ml-3 text-xs font-mono text-foreground'>SYS-{project?.priorityLevel}</p>
+              <p className='ml-3 text-xs font-mono text-foreground'>SYS-{project?.priorityLevel}</p>
+            </div>
+
+            <div className='bg-gray-200/5 py-1.5 px-4 rounded-md'>
+              <a href={project?.liveLink} className='flex items-center gap-2 font-mono'><Lock size={13} color='orange' /> <p className='text-sm text-muted-foreground'>https://<b className='text-foreground'>{project?.liveLink.replace("https://", "")}</b></p></a>
+            </div>
+
+
+            <div className='flex items-center gap-1'>
+              <div className='w-3 h-3 bg-orange-500 rounded-full'><div className='w-3 h-3 bg-orange-500 rounded-full animate-ping'></div></div>
+              <p className='font-mono text-orange-500'>Live</p>
+            </div>
           </div>
 
-          <div className='bg-gray-200/5 py-1.5 px-4 rounded-md'>
-            <a href={project?.liveLink} className='flex items-center gap-2 font-mono'><Lock size={13} color='orange' /> <p className='text-sm text-muted-foreground'>https://<b className='text-foreground'>{project?.liveLink.replace("https://", "")}</b></p></a>
+          {/* Project image */}
+          <div className='grow relative flex justify-center items-center overflow-hidden'>
+            <div className='absolute top-0 left-0 w-full h-full hover:bg-black/10 flex justify-center items-center group transition z-10'>
+              <button className='flex items-center gap-1 group-hover:opacity-100 opacity-0 bg-orange-400 text-xs p-2 rounded-md cursor-pointer shadow'>
+                <ArrowUpLeftFromSquareIcon size={14} /> Insect Architecture & specs
+              </button>
+            </div>
+            <div className='absolute left-5 top-5 space-x-3 text-[10px] font-semibold z-10'>
+              <button className='uppercase py-1.5 px-2 bg-gray-500/5 rounded-sm'>Web</button>
+              <button className='uppercase py-1.5 px-2 bg-orange-500 rounded-sm'>featured system</button>
+            </div>
+
+            <div className='w-full h-full overflow-hidden flex justify-center items-center scale-125'>
+              <img src={project?.image === "" ? projectDefault : project?.image} alt={project?.projectName} />
+            </div>
           </div>
 
+          {/* Bottom bar */}
+          <div className='hidden lg:flex justify-between items-center bg-gray-500/5 p-3 px-5'>
 
-          <div className='flex items-center gap-1'>
-            <div className='w-3 h-3 bg-orange-500 rounded-full'><div className='w-3 h-3 bg-orange-500 rounded-full animate-ping'></div></div>
-            <p className='font-mono text-orange-500'>Live</p>
+            <div className='flex items-center gap-2 font-mono'>
+              <Wifi size={14} color='orange' />
+              <p className='text-xs text-muted-foreground'>Protocol: HTTPS // REST / API</p>
+            </div>
+
+            <div>
+              <p className='text-xs text-muted-foreground font-mono'>200 OK . 18ms</p>
+            </div>
           </div>
+
         </div>
+      }
 
-        {/* Project image */}
-        <div className='grow relative flex justify-center items-center overflow-hidden'>
-          <div className='absolute top-0 left-0 w-full h-full hover:bg-black/10 flex justify-center items-center group transition z-10'>
-            <button className='flex items-center gap-1 group-hover:opacity-100 opacity-0 bg-orange-400 text-xs p-2 rounded-md cursor-pointer shadow'>
-              <ArrowUpLeftFromSquareIcon size={14} /> Insect Architecture & specs
-            </button>
-          </div>
-          <div className='absolute left-5 top-5 space-x-3 text-[10px] font-semibold z-10'>
-            <button className='uppercase py-1.5 px-2 bg-gray-500/5 rounded-sm'>Web</button>
-            <button className='uppercase py-1.5 px-2 bg-orange-500 rounded-sm'>featured system</button>
-          </div>
-
-          <div className='w-full h-full overflow-hidden flex justify-center items-center scale-125'>
-            <img src={project?.image === "" ? projectDefault : project?.image} alt={project?.projectName} />
-          </div>
-        </div>
-
-        {/* Bottom bar */}
-        <div className='hidden lg:flex justify-between items-center bg-gray-500/5 p-3 px-5'>
-
-          <div className='flex items-center gap-2 font-mono'>
-            <Wifi size={14} color='orange' />
-            <p className='text-xs text-muted-foreground'>Protocol: HTTPS // REST / API</p>
-          </div>
-
-          <div>
-            <p className='text-xs text-muted-foreground font-mono'>200 OK . 18ms</p>
-          </div>
-        </div>
-
-      </div>
 
       {/* Project details */}
       <div className='flex-2 bg-gray-500/5 backdrop-blur-xs p-5 space-y-4'>

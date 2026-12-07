@@ -6,6 +6,7 @@ import { useState } from "react";
 import { VscLayers } from "react-icons/vsc";
 import project1 from "../../assets/image.png"
 import project2 from "../../assets/Screenshot 2026-12-06 153733.png"
+import { cn } from "cn";
 
 const projectData = [
   {
@@ -52,9 +53,9 @@ const projectData = [
 
 const Projects = () => {
   const [category, setCategory] = useState("all")
+  const [displayMode, setDisplayMode] = useState(false)
 
   const projects = category === "all" ? projectData : projectData.filter((data) => data.category === category)
-
   const backend = projectData.filter((data) => data.category === "backend")
   const frontend = projectData.filter((data) => data.category === "frontend")
 
@@ -72,13 +73,13 @@ const Projects = () => {
       <div className="lg:w-260 w-full mx-auto hidden lg:flex justify-between items-center border p-3 border-orange-500/20 bg-orange-500/10 backdrop-blur-xs rounded-lg text-muted-foreground">
 
         <div className="flex items-center text-xs gap-5">
-          <span className="flex items-center gap-1"><div className="w-2 h-2 bg-green-500 animate-pulse rounded-full"></div>Control Plane: Active Sync</span>
+          <div className="flex items-center gap-1"><div className="w-2.5 h-2.5 bg-green-500 animate-pulse rounded-full"></div>Control Plane: Active Sync</div>
           <span className="flex items-center gap-1"><GrSystem size={14} /> Total System: {projectData.length}</span>
           <span className="flex items-center gap-1"><Wifi size={14} /> Live Developments: {projectData.length} </span>
         </div>
 
         <div>
-          <p className="text-xs">View Mode: <span>dual-pane showcase</span></p>
+          <p className="text-xs">View Mode: <span>{!displayMode ? "Dual Mode" : "Grid Mode"}</span></p>
         </div>
       </div>
 
@@ -87,19 +88,21 @@ const Projects = () => {
 
         <div className="lg:w-max w-full flex justify-between items-center gap-1 border p-1.5 border-orange-500/20 bg-orange-500/10 backdrop-blur-xs rounded-lg">
 
-          <button onClick={() => setCategory("all")} className="text-xs w-max hover:bg-orange-500 p-1.5 lg:px-3 px-5 rounded-sm transition cursor-pointer">
+          <button onClick={() => setCategory("all")} className={`${category === "all" ? "bg-orange-500" : "bg-transparent"} text-xs w-max hover:bg-orange-500/40 p-1.5 lg:px-3 px-5 rounded-sm transition cursor-pointer`}>
             All <span className=" px-1 rounded-full bg-orange-500/20 text-xs">{projectData.length}</span>
           </button>
-          <button onClick={() => setCategory("frontend")} className="text-xs w-max hover:bg-orange-500 p-1.5 lg:px-3 px-5 rounded-sm transition cursor-pointer">
+
+          <button onClick={() => setCategory("frontend")} className={`${category === "frontend" ? "bg-orange-500" : "bg-transparent"} text-xs w-max hover:bg-orange-500/40 p-1.5 lg:px-3 px-5 rounded-sm transition cursor-pointer`}>
             Frontend <span className=" px-1 rounded-full bg-orange-500/20 text-xs">{frontend.length}</span>
           </button>
-          <button onClick={() => setCategory("backend")} className="text-xs w-max hover:bg-orange-500 p-1.5 lg:px-3 px-5 rounded-sm transition cursor-pointer">
+
+          <button onClick={() => setCategory("backend")} className={`${category === "backend" ? "bg-orange-500" : "bg-transparent"} text-xs w-max hover:bg-orange-500/40 p-1.5 lg:px-3 px-5 rounded-sm transition cursor-pointer`}>
             Backend <span className=" px-1 rounded-full bg-orange-500/20 text-xs">{backend.length}</span>
           </button>
 
         </div>
 
-        <div className="flex items-center gap-3 lg:w-auto w-full ">
+        <div className="hidden lg:flex items-center gap-3 lg:w-auto w-full ">
           <div className="lg:w-auto w-full">
             <div className="flex items-center gap-2 border p-2 border-orange-500/20 bg-orange-500/10 backdrop-blur-xs rounded-lg">
               <Search size={14} className="text-muted-foreground" />
@@ -107,24 +110,19 @@ const Projects = () => {
             </div>
           </div>
 
-          <div className="hidden lg:flex items-center gap-1  border p-1 border-orange-500/20 bg-orange-500/10 backdrop-blur-xs rounded-lg">
-            <span className="bg-orange-500/10 p-1.5 rounded-sm"><List size={16} /></span>
-            <span className=" p-1.5 rounded-sm"><Grid2X2 size={16} /></span>
+          <div className="hidden lg:flex items-center gap-1 border p-1 border-orange-500/20 bg-orange-500/10 backdrop-blur-xs rounded-lg">
+            <button onClick={() => setDisplayMode(false)} className={cn(!displayMode && "bg-orange-500", "hover:bg-orange-500/30 p-1.5 rounded-sm cursor-pointer")}><List size={16} /></button>
+            <button onClick={() => setDisplayMode(true)} className={cn(displayMode && "bg-orange-500", "hover:bg-orange-500/30 p-1.5 rounded-sm cursor-pointer")}><Grid2X2 size={16} /></button>
           </div>
         </div>
 
       </div>
 
       {/* Project view */}
-
       <div>
-
-
         <div>
-
           {
             projects.length === 0 ?
-
               <div className="w-full flex flex-col h-80 justify-center items-center bg-orange-500/10 border-orange-500/30 backdrop-blur-xs rounded-2xl border-2 border-dotted">
                 <div className="flex flex-col h-80 justify-center items-center lg:p-0 p-10 gap-2 w-80  mx-auto text-center">
                   <VscLayers size={50} className="text-muted-foreground " />
@@ -133,10 +131,10 @@ const Projects = () => {
                 </div>
               </div>
               :
-              <div className="space-y-5">
+              <div className={cn(displayMode ? "grid grid-cols-3 gap-5" : "space-y-5")}>
                 {
                   projects.map((data, index) => (
-                    <ProjectCard key={index} project={data} />
+                    <ProjectCard key={index} project={data} mode={displayMode} />
                   ))
                 }
               </div>
