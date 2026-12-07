@@ -2,10 +2,12 @@ import { Code } from 'lucide-react'
 import self from "../../assets/IMG-20261123-WA0021.jpg"
 import { CgArrowTopRight } from 'react-icons/cg'
 import { useScrollReveal } from '@/lib/reveal';
-import { useRef } from 'react';
+import { useRef, useState } from 'react';
+import myself from "../../assets/IMG-20261123-WA0021.jpg"
 
 
 const AboutCard = () => {
+  const [profile, setProfile] = useState(false)
   const ref = useRef(null);
   useScrollReveal(ref);
 
@@ -19,8 +21,8 @@ const AboutCard = () => {
         </div>
 
         <div className='bg-orange-500/20 p-1.5 rounded-md backdrop-blur-xs flex items-center gap-2 shadow'>
-          <button className='flex items-center p-1.5 gap-1 bg-orange-400  cursor-pointer hover:bg-gray-800 text-white rounded-sm text-[10px]'><Code size={14} />developer.ts</button>
-          <button className='flex items-center p-1.5 gap-1 bg-orange-400 cursor-pointer hover:bg-gray-800 text-white rounded-sm text-[10px]'><CgArrowTopRight size={14} />portrait.png</button>
+          <Btn action={false} text={"developer.ts"} setProfile={setProfile} profile={!profile} icon={<CgArrowTopRight />} />
+          <Btn action={true} text={"portrait.png"} setProfile={setProfile} profile={profile} icon={<Code size={14} />} />
         </div>
       </div>
 
@@ -42,51 +44,57 @@ const AboutCard = () => {
           </div>
         </div>
 
-        <div className="py-3 px-5">
-          <pre className="overflow-x-auto whitespace-pre-wrap font-mono text-sm leading-7">
-            <code>
-              <span className="text-purple-400">const</span>{" "}
-              <span className="text-blue-400">developer</span>{" "}
-              <span className="text-white">= {"{"}</span>
-              {"\n"}
+        {
+          !profile ? (<div className="py-3 px-5">
+            <pre className="overflow-x-auto whitespace-pre-wrap font-mono lg:text-sm text-xs leading-7">
+              <code>
+                <span className="text-purple-400">const</span>{" "}
+                <span className="text-blue-400">developer</span>{" "}
+                <span className="text-white">= {"{"}</span>
+                {"\n"}
 
-              {"  "}<span className="text-sky-400">role</span>
-              <span className="text-white">: </span>
-              <span className="text-green-400">'Full-Stack & Instructor'</span>,
-              {"\n"}
+                {"  "}<span className="text-sky-400">role</span>
+                <span className="text-white">: </span>
+                <span className="text-green-400">'Full-Stack & Instructor'</span>,
+                {"\n"}
 
-              {"  "}<span className="text-sky-400">frontend</span>
-              <span className="text-white">: </span>
-              <span className="text-green-400">['JS', 'TS', 'React', 'Next']</span>,
-              {"\n"}
+                {"  "}<span className="text-sky-400">frontend</span>
+                <span className="text-white">: </span>
+                <span className="text-green-400">['JS', 'TS', 'React', 'Next']</span>,
+                {"\n"}
 
-              {"  "}<span className="text-sky-400">backend</span>
-              <span className="text-white">: </span>
-              <span className="text-green-400">['Node', 'Express', 'Nest', 'Python']</span>,
-              {"\n"}
+                {"  "}<span className="text-sky-400">backend</span>
+                <span className="text-white">: </span>
+                <span className="text-green-400">['Node', 'Express', 'Nest', 'Python']</span>,
+                {"\n"}
 
-              {"  "}<span className="text-sky-400">database</span>
-              <span className="text-white">: </span>
-              <span className="text-green-400">['Postgres', 'Prisma', 'MongoDB', 'Mongoose', 'Redis']</span>,
-              {"\n"}
+                {"  "}<span className="text-sky-400">database</span>
+                <span className="text-white">: </span>
+                <span className="text-green-400">['Postgres', 'Prisma', 'MongoDB', 'Mongoose', 'Redis']</span>,
+                {"\n"}
 
-              {"  "}<span className="text-sky-400">productionScale</span>
-              <span className="text-white">: </span>
-              <span className="text-orange-300">'1,000+ active users'</span>,
-              {"\n"}
+                {"  "}<span className="text-sky-400">productionScale</span>
+                <span className="text-white">: </span>
+                <span className="text-orange-300">'1,000+ active users'</span>,
+                {"\n"}
 
-              {"  "}<span className="text-sky-400">delivery</span>
-              <span className="text-white">: </span>
-              <span className="text-purple-400">async</span>{" "}
-              <span className="text-yellow-300">()</span>{" "}
-              <span className="text-purple-400">=&gt;</span>{" "}
-              <span className="text-green-400">'Clean, Tested & Scalable'</span>
-              {"\n"}
+                {"  "}<span className="text-sky-400">delivery</span>
+                <span className="text-white">: </span>
+                <span className="text-purple-400">async</span>{" "}
+                <span className="text-yellow-300">()</span>{" "}
+                <span className="text-purple-400">=&gt;</span>{" "}
+                <span className="text-green-400">'Clean, Tested & Scalable'</span>
+                {"\n"}
 
-              <span className="text-white">{"}"}</span>;
-            </code>
-          </pre>
-        </div>
+                <span className="text-white">{"}"}</span>;
+              </code>
+            </pre>
+          </div>)
+            : (<div className='w-full h-100 flex justify-center items-start overflow-hidden '>
+              <img src={myself} alt="myself" />
+            </div>)
+        }
+
 
 
       </div>
@@ -99,6 +107,11 @@ const AboutCard = () => {
       </div>
     </div>
   )
+}
+
+
+const Btn = ({ action, text, setProfile, profile, icon }) => {
+  return <button onClick={() => setProfile(action)} className={`${profile && "bg-amber-500"} flex items-center py-1 px-2 gap-1  cursor-pointer text-foreground rounded-sm text-[11px]`}>{icon}{text}</button>
 }
 
 export default AboutCard

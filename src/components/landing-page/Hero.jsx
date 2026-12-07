@@ -1,4 +1,4 @@
-import { ArrowDown, Award, BoxesLinked, BoxesLinkedIcon, Briefcase, Code2Icon, Folder, GitBranch, Link2, ProjectorIcon, } from "lucide-react"
+import { ArrowDown, Award, BoxesLinked, BoxesLinkedIcon, Briefcase, Code2Icon, File, Folder, GitBranch, Link2, ProjectorIcon, } from "lucide-react"
 import { Link } from "react-router-dom"
 import picture from "../../assets/IMG-20261123-WA0021.jpg"
 import { PrimaryBtn, SecondaryBtn } from "../common/button"
@@ -6,6 +6,7 @@ import { FaGithub, FaLinkedin } from "react-icons/fa"
 import { Badge } from "../ui/badge"
 import { HeroCard } from "../common/HeroCard"
 import { PiStudent } from "react-icons/pi"
+import { FcDocument } from "react-icons/fc"
 
 const Hero = () => {
   return (
@@ -47,12 +48,9 @@ const Hero = () => {
               </a>
 
               <a href="/public/OLUWAFEMI MICHAEL JINADU - PROFESSIONAL RESUME.pdf" target="_blank" download="/public/OLUWAFEMI MICHAEL JINADU - PROFESSIONAL RESUME.pdf">
-                <SecondaryBtn text="View CV" icon={<Link2 size={16} />} />
+                <SecondaryBtn text="View CV" icon={<File size={16} />} />
               </a>
 
-
-
-              {/* <Link to={'https//googlegrive.com'} className="flex items-center text-muted-foreground p-2 font-semibold text-sm lg:text-lg  lg:text-md hover:text-orange-400"><Award />Credentials</Link> */}
             </div>
 
 
