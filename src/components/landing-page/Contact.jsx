@@ -1,5 +1,6 @@
 import React, { useRef, useState } from 'react'
 import { FaGithub, FaMessage } from 'react-icons/fa6'
+import { BsTwitterX } from "react-icons/bs";
 import { Copy, MessageCircle } from 'lucide-react'
 import Card from '../common/Card'
 import { FaLinkedinIn } from 'react-icons/fa'
@@ -25,9 +26,9 @@ const socialPlatform = [
     desc: "Code repositories & contributions"
   },
   {
-    icon: <FaLinkedinIn size={20} />,
+    icon: <BsTwitterX size={20} />,
     socialName: "Twitter",
-    link: "https://x.com/Emily4pf",
+    link: "https://x.com/oluwafemi_techx",
     linkName: "@oluwafemi_techx",
     desc: "Tech insights & developer updates"
   },
